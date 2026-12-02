@@ -17,6 +17,7 @@ h1 { font-size: 1.4rem; margin: 0 0 8px; }
 h2 { font-size: 1.05rem; margin: 24px 0 8px; }
 .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 16px; }
 .muted { color: var(--muted); }
+a { color: var(--primary); }
 .small { font-size: .85rem; }
 label { display: block; font-weight: 600; margin: 16px 0 6px; }
 input[type=text], textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; font: inherit; }

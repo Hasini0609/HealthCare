@@ -138,3 +138,9 @@ def test_prediction_exception_shows_error_page(client, monkeypatch):
     assert r.status_code == 500
     assert "Something went wrong" in r.text
     assert client.post("/api/predict", json={"symptoms": ["fever"]}).status_code == 500
+
+
+def test_timestamp_filter():
+    from app.main import _format_timestamp
+    assert _format_timestamp("2026-12-02T05:53:15+00:00") == "02 Dec 2026, 05:53 UTC"
+    assert _format_timestamp("garbage") == "garbage"

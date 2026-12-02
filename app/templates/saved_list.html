@@ -10,7 +10,7 @@
     {% for item in items %}
       <tr>
         <td><a href="/saved/{{ item.id }}">{{ item.label or "Result #" ~ item.id }}</a></td>
-        <td>{{ item.created_at }}</td>
+        <td>{{ item.created_at|timestamp }}</td>
         <td>{% if item.result.predictions %}{{ item.result.predictions[0].condition }} ({{ item.result.predictions[0].percent }}%){% else %}—{% endif %}</td>
         <td>{{ item.result.recognized_symptoms|join(", ") }}</td>
       </tr>

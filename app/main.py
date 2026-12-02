@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import logging
 from contextlib import asynccontextmanager
+from datetime import datetime
 from pathlib import Path
 
 from fastapi import FastAPI, Form, Request
@@ -26,6 +27,17 @@ logger = logging.getLogger("healthtrack")
 
 BASE_DIR = Path(__file__).resolve().parent
 templates = Jinja2Templates(directory=BASE_DIR / "templates")
+
+
+def _format_timestamp(value: str) -> str:
+    """'2026-12-02T05:53:15+00:00' -> '02 Dec 2026, 05:53 UTC' (falls back to raw)."""
+    try:
+        return datetime.fromisoformat(value).strftime("%d %b %Y, %H:%M UTC")
+    except (TypeError, ValueError):
+        return value
+
+
+templates.env.filters["timestamp"] = _format_timestamp
 
 SECURITY_HEADERS = {
     "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'",

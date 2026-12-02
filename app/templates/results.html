@@ -7,7 +7,7 @@
 
 <section class="card">
   <h1>{% if saved %}{{ saved.label or "Saved result" }}{% else %}Possible conditions{% endif %}</h1>
-  {% if saved %}<p class="muted">Saved {{ saved.created_at }}</p>{% endif %}
+  {% if saved %}<p class="muted">Saved {{ saved.created_at|timestamp }}</p>{% endif %}
 
   <div class="alert {% if result.status.value == 'ok' %}alert-info{% elif result.status.value == 'low_confidence' %}alert-warn{% else %}alert-error{% endif %}" role="status">
     {{ result.message }}
