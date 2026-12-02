@@ -1,0 +1,2101 @@
+symptoms,condition
+loss of taste or smell;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+burning urination;cloudy urine;frequent urination,Urinary Tract Infection
+body aches;diarrhea;dry cough;fatigue;fever;headache,COVID-19
+dizziness;nausea;sensitivity to light;severe headache,Migraine
+fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+cough;itchy eyes;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+blurred vision;nausea;severe headache;severe sore throat,Migraine
+facial pain;thick nasal discharge,Sinusitis
+abdominal pain;chills;chronic cough;diarrhea;fatigue;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+chills;mucus production;persistent cough,Bronchitis
+body aches;dry cough;fatigue;fever;loss of taste or smell;sore throat,COVID-19
+cough;fatigue;runny nose;sneezing;sore throat,Common Cold
+cough;fatigue;headache;runny nose;sneezing;sore throat,Common Cold
+abdominal pain;dark urine;diarrhea;mild fever;nausea,Food Poisoning
+cough;sneezing;watery eyes,Seasonal Allergies
+brittle nails;dizziness;pale skin;weakness,Iron-Deficiency Anemia
+nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+brittle nails;dizziness;fatigue;shortness of breath;weakness,Iron-Deficiency Anemia
+back pain;frequent urination;lower abdominal pain,Urinary Tract Infection
+abdominal pain;chills;headache;loss of appetite;nausea;vomiting,Food Poisoning
+chills;fatigue,Influenza (Flu)
+fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+cough;headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+cough;facial pain;fatigue;headache;mild fever;nasal congestion;shortness of breath;thick nasal discharge;tooth pain,Sinusitis
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;runny nose;shortness of breath,Bronchitis
+itchy eyes;runny nose;watery eyes,Seasonal Allergies
+cough;facial pain;fatigue;headache;mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+back pain;burning urination;lower abdominal pain,Urinary Tract Infection
+blurred vision;dizziness;fatigue;nausea;sensitivity to light;sensitivity to sound;vomiting,Migraine
+cough;fatigue;itchy eyes;sneezing,Seasonal Allergies
+abdominal pain;diarrhea;fatigue;headache;nausea;vomiting,Food Poisoning
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;chronic cough;cloudy urine;heartburn,Gastroesophageal Reflux (GERD)
+headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+dark urine;dizziness;dry mouth;thirst,Dehydration
+body aches;cough;fatigue;sweating,Influenza (Flu)
+facial pain;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+fatigue;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+dry cough;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+headache;mild fever;thick nasal discharge;tooth pain,Sinusitis
+itchy eyes;nasal congestion;severe headache;watery eyes,Seasonal Allergies
+brittle nails;cold hands and feet;dizziness;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;chronic cough,Gastroesophageal Reflux (GERD)
+blurred vision;nausea;severe headache,Migraine
+burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+abdominal pain;chills;diarrhea;headache;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+blood in urine;burning urination;frequent urination;mild fever,Urinary Tract Infection
+dry cough;fatigue;loss of taste or smell;shortness of breath,COVID-19
+blurred vision;dizziness;nausea;sensitivity to light;severe headache,Migraine
+chest discomfort;fatigue;mild fever;sore throat,Bronchitis
+facial pain;fatigue;headache;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+dark urine;dry mouth;thirst,Dehydration
+abdominal pain;chills;nausea,Food Poisoning
+blurred vision;fatigue;sensitivity to light;severe headache,Migraine
+body aches;cough;fatigue;high fever,Influenza (Flu)
+rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+blood in urine;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+chest discomfort;feeling of dread;rapid heartbeat;sensitivity to sound;sweating,Anxiety / Panic Attack
+brittle nails;fatigue;pale skin;rapid heartbeat,Iron-Deficiency Anemia
+chest discomfort;fatigue;mucus production;persistent cough,Bronchitis
+blurred vision;nausea;sensitivity to light;sensitivity to sound,Migraine
+facial pain;fever;severe sore throat,Strep Throat
+fatigue;nausea;sensitivity to light;sensitivity to sound;vomiting,Migraine
+dizziness;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+acid regurgitation;chest discomfort,Gastroesophageal Reflux (GERD)
+back pain;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+cough;itchy eyes;nasal congestion;watery eyes,Seasonal Allergies
+chills;fever;headache;swollen lymph nodes,Strep Throat
+cough;facial pain;mild fever;thick nasal discharge;tooth pain,Sinusitis
+dry cough;fever,COVID-19
+dizziness;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+chest discomfort;chills;fatigue;shortness of breath,Bronchitis
+body aches;dry cough;fatigue;headache;wheezing,COVID-19
+fever;headache;loss of appetite;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+nausea;sensitivity to light;severe headache,Migraine
+fatigue;runny nose;sneezing;watery eyes,Seasonal Allergies
+headache;loss of appetite;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;nausea;sensitivity to light,Migraine
+nausea;sensitivity to light;severe headache,Migraine
+dark urine;dry mouth;fatigue;thirst,Dehydration
+body aches;chills;cough;fatigue;high fever;loss of appetite;sweating,Influenza (Flu)
+dizziness;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+fatigue;mild fever;nasal congestion;numbness or tingling;runny nose;sneezing;sore throat,Common Cold
+burning urination;cloudy urine;fatigue;frequent urination,Urinary Tract Infection
+headache;nasal congestion;sneezing;sore throat;watery eyes,Common Cold
+chills;fatigue;headache;high fever;runny nose;sore throat,Influenza (Flu)
+blurred vision;nausea;sensitivity to light;vomiting,Migraine
+confusion;dark urine;fatigue;headache;thirst,Dehydration
+chills;cough;fatigue;headache;high fever;sore throat,Influenza (Flu)
+abdominal pain;diarrhea;headache;mild fever;nausea;vomiting,Food Poisoning
+abdominal pain;back pain;loss of appetite;nausea,Food Poisoning
+mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+itchy eyes;runny nose,Seasonal Allergies
+headache;mild fever;nasal congestion;reduced sense of smell,Sinusitis
+confusion;dark urine;dizziness;dry mouth;headache;sweating,Dehydration
+cough;dry cough;nasal congestion;runny nose;sore throat,Common Cold
+blurred vision;dizziness;nausea;sensitivity to light;severe headache,Migraine
+chest discomfort;chills;fatigue;mild fever;persistent cough;wheezing,Bronchitis
+fatigue;headache;rapid heartbeat;severe headache;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+dizziness;dry mouth;fatigue;reduced urination,Dehydration
+confusion;dark urine;dizziness;dry mouth;fatigue;persistent cough;reduced urination;thirst,Dehydration
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+blood in urine;fatigue;frequent urination;loss of taste or smell;lower abdominal pain;mild fever,Urinary Tract Infection
+body aches;dry cough;fatigue;fever;headache,COVID-19
+acid regurgitation;chest discomfort;chronic cough,Gastroesophageal Reflux (GERD)
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+cough;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+chills;diarrhea;fatigue;headache;loss of appetite;nausea;wheezing,Food Poisoning
+cough;itchy throat;runny nose;watery eyes,Seasonal Allergies
+feeling of dread;nausea;numbness or tingling;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+brittle nails;fatigue;shortness of breath;weakness,Iron-Deficiency Anemia
+diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell,COVID-19
+fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+brittle nails;fatigue;pale skin,Iron-Deficiency Anemia
+chest discomfort;mild fever;mucus production;persistent cough;sore throat,Bronchitis
+cough;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+body aches;chills;cough;headache;runny nose;sweating;thirst,Influenza (Flu)
+cough;headache;mild fever;nasal congestion;runny nose;sore throat,Common Cold
+cough;fatigue;mild fever;nasal congestion;runny nose;sneezing,Common Cold
+fatigue;itchy throat;sneezing;watery eyes,Seasonal Allergies
+burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain;mild fever;painful swallowing,Urinary Tract Infection
+fatigue;nausea;sensitivity to light;severe headache,Migraine
+body aches;chills;cough;fatigue;headache;high fever;sore throat,Influenza (Flu)
+cough;fatigue;itchy eyes;loss of taste or smell;nasal congestion;watery eyes,Seasonal Allergies
+burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+confusion;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+abdominal pain;chest discomfort;diarrhea;headache;loss of appetite;nausea;vomiting,Food Poisoning
+fatigue;nausea;sensitivity to light;severe headache;vomiting,Migraine
+headache;nasal congestion;runny nose;sore throat,Common Cold
+abdominal pain;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+body aches;chills;cough;fatigue;headache;sore throat;sweating;swollen lymph nodes,Influenza (Flu)
+chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+fever;loss of appetite;red spots on palate;severe sore throat,Strep Throat
+chest discomfort;dizziness;feeling of dread;nausea;rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+dizziness;fatigue;nausea;sensitivity to light;severe headache;vomiting,Migraine
+cloudy urine;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+cough;fatigue;headache;nasal congestion;sore throat;watery eyes,Common Cold
+fatigue;frequent urination;lower abdominal pain;thick nasal discharge,Urinary Tract Infection
+cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat,Iron-Deficiency Anemia
+chest discomfort;chills;fatigue;mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;watery eyes,COVID-19
+acid regurgitation;chest discomfort;heartburn;loss of appetite;nausea,Gastroesophageal Reflux (GERD)
+chest discomfort;heartburn;persistent cough;wheezing,Bronchitis
+dizziness;feeling of dread;nausea;sweating;trembling,Anxiety / Panic Attack
+cough;headache;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+cough;fatigue;loss of appetite;runny nose;sore throat,Influenza (Flu)
+confusion;dark urine;dizziness;fatigue;reduced urination,Dehydration
+dry mouth;reduced urination;thirst,Dehydration
+acid regurgitation;chest discomfort;chronic cough;nausea,Gastroesophageal Reflux (GERD)
+fatigue;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+facial pain;headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+headache;nasal congestion;reduced sense of smell,Sinusitis
+cough;headache;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+cough;itchy eyes;sneezing;watery eyes,Seasonal Allergies
+dizziness;feeling of dread;sweating;thirst;trembling,Anxiety / Panic Attack
+abdominal pain;fatigue;mild fever;nausea;red spots on palate;vomiting,Food Poisoning
+fatigue;mild fever;mucus production,Bronchitis
+acid regurgitation;chest discomfort,Gastroesophageal Reflux (GERD)
+back pain;blood in urine;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+facial pain;fatigue;headache;nasal congestion,Sinusitis
+acid regurgitation;chest discomfort;sore throat,Gastroesophageal Reflux (GERD)
+cough;facial pain;headache;loss of taste or smell;nasal congestion;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+chills;fever;loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+fever;loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+acid regurgitation;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+body aches;chills;cough;fatigue;high fever;sore throat;sweating,Influenza (Flu)
+cough;itchy eyes;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;chills;fatigue;mild fever;mucus production,Bronchitis
+abdominal pain;diarrhea;nausea;pale skin;vomiting,Food Poisoning
+chills;fever;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+dark urine;dizziness;dry mouth;headache;thirst,Dehydration
+cough;facial pain;fatigue;headache;mild fever;nasal congestion;reduced sense of smell;sweating;thick nasal discharge;tooth pain,Sinusitis
+cough;facial pain;nasal congestion;thick nasal discharge,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+facial pain;headache;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+diarrhea;dry cough;fatigue;fever;headache,COVID-19
+cough;fatigue;mild fever;nasal congestion;sore throat;weakness,Common Cold
+headache;nasal congestion;runny nose;sore throat;watery eyes,Common Cold
+nasal congestion;sneezing;sore throat,Common Cold
+dark urine;dry mouth;thirst,Dehydration
+itchy eyes;itchy throat;runny nose;sensitivity to light;sneezing;watery eyes,Seasonal Allergies
+itchy eyes;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+fatigue;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+dizziness;fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+body aches;chills;cough;fatigue;high fever;loss of appetite;sweating,Influenza (Flu)
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+cough;headache;mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+fatigue;persistent cough,Bronchitis
+dry cough;fatigue;fever;loss of taste or smell;sore throat,COVID-19
+fatigue;itchy eyes;nasal congestion;pale skin;runny nose,Seasonal Allergies
+brittle nails;dizziness;fatigue;headache;shortness of breath,Iron-Deficiency Anemia
+abdominal pain;chills;diarrhea;nausea;sweating;vomiting,Food Poisoning
+mild fever;nasal congestion;sneezing;sore throat,Common Cold
+cough;itchy eyes;itchy throat;sneezing;watery eyes,Seasonal Allergies
+blurred vision;dizziness;nausea;sensitivity to light;severe headache,Migraine
+dizziness;fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting;wheezing,Migraine
+chest discomfort;persistent cough;rapid heartbeat;trembling,Anxiety / Panic Attack
+back pain;burning urination;cloudy urine;lower abdominal pain;mild fever,Urinary Tract Infection
+cough;fatigue;high fever;sweating,Influenza (Flu)
+chills;red spots on palate;severe headache;severe sore throat;swollen lymph nodes,Strep Throat
+dry cough;fever;loss of taste or smell;shortness of breath;sore throat,COVID-19
+acid regurgitation;chest discomfort;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+chest discomfort;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;chills;loss of appetite;vomiting,Food Poisoning
+itchy eyes;itchy throat;watery eyes,Seasonal Allergies
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+back pain;blood in urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+brittle nails;dizziness;fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;chills;fatigue;headache;runny nose;sore throat,Influenza (Flu)
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+chills;cough;itchy throat;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+abdominal pain;body aches;chills;cough;fatigue;high fever;sweating,Influenza (Flu)
+dark urine;dizziness;dry mouth;headache;thirst,Dehydration
+blurred vision;sensitivity to light;severe headache;vomiting,Migraine
+dry cough;fatigue;shortness of breath;sore throat,COVID-19
+nausea;sensitivity to light;sensitivity to sound,Migraine
+abdominal pain;chills;diarrhea;fatigue;nausea;vomiting,Food Poisoning
+fatigue;mild fever;mucus production;persistent cough;sore throat,Bronchitis
+blood in urine;cloudy urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+itchy eyes;itchy throat;runny nose;sneezing;tooth pain;watery eyes,Seasonal Allergies
+feeling of dread;nausea;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+abdominal pain;chills;diarrhea;headache;itchy eyes;nausea,Food Poisoning
+chest discomfort;chills;fatigue;mild fever;mucus production;persistent cough;rapid heartbeat;shortness of breath;sore throat,Bronchitis
+diarrhea;fatigue;loss of appetite;mild fever;nausea,Food Poisoning
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+abdominal pain;diarrhea;fatigue;headache;nausea;vomiting,Food Poisoning
+chest discomfort;fatigue;mild fever;mucus production;persistent cough,Bronchitis
+fatigue;fever;sore throat,COVID-19
+back pain;blood in urine;burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain;runny nose,Urinary Tract Infection
+back pain;burning urination;diarrhea;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chills;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+cough;fatigue;headache;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+abdominal pain;diarrhea;mild fever;nausea;vomiting,Food Poisoning
+fatigue;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+dark urine;dizziness;dry mouth;reduced urination,Dehydration
+acid regurgitation;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+burning urination;frequent urination,Urinary Tract Infection
+burning urination;frequent urination;lower abdominal pain;mild fever;sensitivity to light,Urinary Tract Infection
+burning urination;fatigue;frequent urination;mild fever,Urinary Tract Infection
+pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+blurred vision;chronic cough;nausea;sensitivity to light,Migraine
+fever;headache;loss of appetite;nasal congestion;painful swallowing;severe sore throat,Strep Throat
+dry cough;fever;weakness,COVID-19
+cough;itchy eyes;itchy throat;sneezing;watery eyes,Seasonal Allergies
+back pain;blood in urine;burning urination;cloudy urine;lower abdominal pain,Urinary Tract Infection
+diarrhea;headache;nausea;vomiting,Food Poisoning
+fatigue;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+numbness or tingling;rapid heartbeat;trembling,Anxiety / Panic Attack
+body aches;chills;cough;dry mouth;fatigue;headache;high fever;sweating,Influenza (Flu)
+sensitivity to light;severe headache;vomiting,Migraine
+dry cough;fever;loss of taste or smell;sore throat,COVID-19
+fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+brittle nails;fatigue;headache;pale skin;rapid heartbeat;shortness of breath;tooth pain;weakness,Iron-Deficiency Anemia
+nausea;sensitivity to light;severe headache,Migraine
+dizziness;rapid heartbeat;trembling,Anxiety / Panic Attack
+nausea;sensitivity to light;severe headache;vomiting,Migraine
+chills;itchy eyes;mucus production;persistent cough,Bronchitis
+dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+runny nose;sneezing,Common Cold
+back pain;blood in urine;burning urination;cloudy urine;lower abdominal pain,Urinary Tract Infection
+frequent urination;nausea;sensitivity to light;vomiting,Migraine
+facial pain;nasal congestion;rapid heartbeat;reduced sense of smell;thick nasal discharge,Sinusitis
+brittle nails;cold hands and feet;fatigue;headache;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+blood in urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chronic cough;cough;facial pain;headache;mild fever;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+chest discomfort;dizziness;nausea;shortness of breath;trembling,Anxiety / Panic Attack
+fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+blurred vision;dizziness;nausea;severe headache;vomiting,Migraine
+fatigue;itchy eyes;reduced sense of smell;watery eyes,Seasonal Allergies
+fever;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+back pain;frequent urination;lower abdominal pain;mild fever;painful swallowing,Urinary Tract Infection
+chills;dark urine;fever;headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+diarrhea;dry cough;loss of taste or smell;shortness of breath,COVID-19
+cough;mild fever;runny nose;sneezing;thirst,Common Cold
+body aches;dry cough;fever;loss of taste or smell;shortness of breath,COVID-19
+blurred vision;nausea;severe headache;vomiting;weakness,Migraine
+fever;loss of taste or smell,COVID-19
+diarrhea;fever;headache;loss of taste or smell;shortness of breath;sore throat,COVID-19
+chest discomfort;persistent cough;wheezing,Bronchitis
+confusion;dark urine;dizziness;dry mouth;reduced urination,Dehydration
+abdominal pain;fatigue;nausea;swollen lymph nodes;vomiting,Food Poisoning
+diarrhea;dry cough;fever;loss of taste or smell;shortness of breath,COVID-19
+chest discomfort;chills;dry mouth;fatigue;shortness of breath,Bronchitis
+itchy eyes;itchy throat;runny nose;sneezing,Seasonal Allergies
+body aches;confusion;dark urine;dizziness;reduced urination;thirst,Dehydration
+itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+body aches;chills;fatigue;runny nose,Influenza (Flu)
+acid regurgitation;chest discomfort;nausea;pale skin;sore throat,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;chronic cough;itchy throat;sore throat,Gastroesophageal Reflux (GERD)
+dry cough;fatigue;loss of taste or smell,COVID-19
+body aches;diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;severe sore throat;sore throat,COVID-19
+confusion;dark urine;dizziness;fatigue,Dehydration
+cough;itchy eyes;nasal congestion;runny nose;sensitivity to sound;sneezing;watery eyes,Seasonal Allergies
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+headache;nasal congestion;runny nose,Common Cold
+blurred vision;dark urine;dizziness;fatigue;nausea;sensitivity to light;severe headache;vomiting,Migraine
+fatigue;fever;headache;loss of taste or smell,COVID-19
+loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+chest discomfort;chills;mild fever;mucus production;shortness of breath;sore throat,Bronchitis
+feeling of dread;nausea;numbness or tingling;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+body aches;fatigue;headache;runny nose,Influenza (Flu)
+blood in urine;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+fever;red spots on palate;swollen lymph nodes,Strep Throat
+chest discomfort;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+diarrhea;dry cough;fatigue;fever;loss of taste or smell;mucus production;shortness of breath;sore throat,COVID-19
+chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+chills;cough;high fever;loss of appetite,Influenza (Flu)
+abdominal pain;chest discomfort;diarrhea;fatigue;loss of appetite;nausea,Food Poisoning
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+acid regurgitation;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+facial pain;fatigue;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+abdominal pain;dry mouth;nausea;vomiting,Food Poisoning
+fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+body aches;dry cough;fatigue;fever;loss of taste or smell;shortness of breath;sore throat,COVID-19
+confusion;dark urine;dizziness;dry mouth;headache;reduced urination;thirst,Dehydration
+abdominal pain;body aches;diarrhea;nausea;vomiting,Food Poisoning
+facial pain;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+diarrhea;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+chills;fatigue;mild fever;persistent cough,Bronchitis
+cough;facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+fatigue;headache;nasal congestion,Sinusitis
+body aches;fatigue;headache;high fever;loss of appetite;severe headache,Influenza (Flu)
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+abdominal pain;diarrhea;fatigue;headache;nausea;vomiting,Food Poisoning
+abdominal pain;diarrhea;fatigue;vomiting,Food Poisoning
+acid regurgitation;blurred vision;nausea;sensitivity to light,Migraine
+itchy eyes;sneezing,Seasonal Allergies
+dark urine;thirst,Dehydration
+blurred vision;itchy eyes;itchy throat;runny nose,Seasonal Allergies
+brittle nails;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+fatigue;mild fever;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+confusion;cough;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+abdominal pain;chills;diarrhea;headache;nausea;vomiting,Food Poisoning
+burning urination;frequent urination;mild fever,Urinary Tract Infection
+chills;loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+acid regurgitation;chest discomfort;chronic cough;cloudy urine,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;cough;heartburn,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+fatigue;headache;runny nose;sneezing,Common Cold
+chest discomfort;fatigue;persistent cough,Bronchitis
+dry cough;fatigue;fever;loss of taste or smell;sore throat,COVID-19
+abdominal pain;loss of appetite;mild fever;nausea,Food Poisoning
+chest discomfort;mild fever;mucus production;shortness of breath,Bronchitis
+body aches;cough;fatigue;high fever;loss of appetite;sore throat;sweating,Influenza (Flu)
+burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+back pain;burning urination;fatigue;fever;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+cold hands and feet;pale skin;shortness of breath,Iron-Deficiency Anemia
+chills;fever;headache;loss of appetite;painful swallowing,Strep Throat
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+runny nose;sneezing;watery eyes,Seasonal Allergies
+chills;confusion;dark urine;dry mouth;headache;thirst,Dehydration
+fatigue;lower abdominal pain;persistent cough,Bronchitis
+chest discomfort;fatigue;feeling of dread;persistent cough;wheezing,Bronchitis
+chills;fatigue;mucus production;persistent cough;shortness of breath,Bronchitis
+dizziness;nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+fever;loss of appetite;persistent cough;red spots on palate;swollen lymph nodes,Strep Throat
+brittle nails;dizziness;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+brittle nails;chronic cough;dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+nausea;sensitivity to light;severe headache,Migraine
+fatigue;itchy eyes;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+abdominal pain;diarrhea;fatigue;headache;mild fever,Food Poisoning
+chest discomfort;confusion;dark urine;dizziness;dry mouth;headache,Dehydration
+cough;nasal congestion;runny nose,Common Cold
+brittle nails;fever;painful swallowing,Strep Throat
+confusion;dark urine;dizziness,Dehydration
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+nausea;sensitivity to light;vomiting,Migraine
+facial pain;fatigue;sensitivity to light;sensitivity to sound;severe headache,Migraine
+facial pain;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+chest discomfort;fatigue;mild fever;mucus production;sore throat;wheezing,Bronchitis
+body aches;fatigue;sweating,Influenza (Flu)
+cough;facial pain;headache;nasal congestion;sweating;thick nasal discharge;tooth pain,Sinusitis
+blurred vision;dizziness;sensitivity to light;severe headache;vomiting,Migraine
+facial pain;fatigue;headache;mild fever;nasal congestion;thick nasal discharge;trembling,Sinusitis
+chills;mild fever;nausea;vomiting,Food Poisoning
+dizziness;sensitivity to light;sensitivity to sound;severe headache,Migraine
+diarrhea;dry cough;fatigue;frequent urination;headache,COVID-19
+dizziness;feeling of dread;numbness or tingling;sweating;trembling,Anxiety / Panic Attack
+body aches;fatigue;fever;loss of taste or smell,COVID-19
+fatigue;nausea;sensitivity to light,Migraine
+brittle nails;dizziness;fatigue;rapid heartbeat;reduced sense of smell;shortness of breath,Iron-Deficiency Anemia
+blurred vision;dizziness;nausea;sensitivity to light;sensitivity to sound;vomiting,Migraine
+fever;nausea;sensitivity to light;severe headache,Migraine
+dark urine;dizziness;headache;thirst,Dehydration
+abdominal pain;diarrhea;fatigue;loss of appetite;nausea;vomiting,Food Poisoning
+abdominal pain;chills;diarrhea;loss of appetite;nausea;vomiting,Food Poisoning
+abdominal pain;chest discomfort;fatigue;headache;mild fever;nausea;vomiting,Food Poisoning
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+chest discomfort;mucus production;shortness of breath;sore throat,Bronchitis
+dizziness;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+blurred vision;facial pain;sensitivity to light;severe headache,Migraine
+body aches;diarrhea;dry cough;fatigue;fever;loss of taste or smell,COVID-19
+lower abdominal pain;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+facial pain;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+fatigue;headache;mild fever;nasal congestion;sore throat,Common Cold
+feeling of dread;numbness or tingling;rapid heartbeat;sweating,Anxiety / Panic Attack
+chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+burning urination;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+fatigue;itchy eyes;lower abdominal pain;runny nose;sneezing;watery eyes,Seasonal Allergies
+blurred vision;fatigue;nausea;sensitivity to light;sensitivity to sound;vomiting,Migraine
+chills;fatigue;mild fever;mucus production,Bronchitis
+body aches;diarrhea;dry cough;fatigue;fever;loss of taste or smell,COVID-19
+cough;facial pain;headache;nasal congestion;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+fatigue;itchy throat;nasal congestion;runny nose;watery eyes,Seasonal Allergies
+dark urine;dizziness;dry mouth;fatigue;headache;thirst,Dehydration
+chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+chills;fatigue,Influenza (Flu)
+frequent urination;lower abdominal pain;mild fever;severe sore throat,Urinary Tract Infection
+cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+back pain;burning urination;lower abdominal pain,Urinary Tract Infection
+diarrhea;fatigue;fever;loss of taste or smell,COVID-19
+feeling of dread;mild fever;runny nose;sneezing,Common Cold
+blurred vision;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+difficulty swallowing;nausea;sensitivity to light,Migraine
+fever;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+abdominal pain;chills;fatigue;mild fever;nausea,Food Poisoning
+fever;painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+chest discomfort;chills;fatigue;mild fever;persistent cough,Bronchitis
+headache;mild fever;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+dry cough;fatigue;sore throat,COVID-19
+cough;facial pain;fatigue;headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+blurred vision;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+blood in urine;burning urination;lower abdominal pain,Urinary Tract Infection
+itchy eyes;itchy throat;nasal congestion;watery eyes,Seasonal Allergies
+body aches;chronic cough;dry cough;fatigue;loss of taste or smell,COVID-19
+body aches;dry cough;fatigue;heartburn;loss of taste or smell;shortness of breath;sore throat,COVID-19
+loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+nasal congestion;severe sore throat;sneezing,Common Cold
+chills;fever;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+cough;fatigue;loss of appetite;runny nose,Influenza (Flu)
+chest discomfort;dizziness;nausea;rapid heartbeat;severe sore throat;sweating,Anxiety / Panic Attack
+chest discomfort;feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+blurred vision;dizziness;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+itchy eyes;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;sore throat,Bronchitis
+facial pain;nasal congestion;nausea;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+acid regurgitation;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+brittle nails;dizziness;headache;pale skin;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+cold hands and feet;fatigue;headache;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;fatigue;reduced sense of smell;shortness of breath;wheezing,Bronchitis
+burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chills;loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+dry cough;fatigue;fever;headache;loss of taste or smell,COVID-19
+fatigue;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+cold hands and feet;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+back pain;blood in urine;burning urination;cloudy urine;lower abdominal pain;mild fever,Urinary Tract Infection
+blurred vision;dizziness;nausea;sensitivity to sound;severe headache,Migraine
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+burning urination;cloudy urine;fatigue;frequent urination;mild fever,Urinary Tract Infection
+dizziness;rapid heartbeat;shortness of breath;sweating;swollen lymph nodes;trembling,Anxiety / Panic Attack
+fever;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;mild fever;mucus production;persistent cough,Bronchitis
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+dry cough;fatigue;fever;headache;loss of taste or smell;sore throat,COVID-19
+abdominal pain;diarrhea;fatigue;loss of appetite;mild fever;vomiting,Food Poisoning
+burning urination;chills;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+cough;fatigue;headache;nasal congestion;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;fatigue;mucus production;persistent cough;sore throat,Bronchitis
+nausea;sensitivity to light;vomiting,Migraine
+chest discomfort;feeling of dread;rapid heartbeat;shortness of breath;sweating,Anxiety / Panic Attack
+chest discomfort;fatigue;mucus production;persistent cough,Bronchitis
+dry cough;fatigue;headache,COVID-19
+acid regurgitation;chest discomfort;chronic cough;nausea,Gastroesophageal Reflux (GERD)
+dark urine;dry mouth;fatigue;thirst,Dehydration
+brittle nails;cold hands and feet;loss of taste or smell;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+blurred vision;nausea;sensitivity to light,Migraine
+back pain;blood in urine;burning urination;fatigue;frequent urination,Urinary Tract Infection
+dark urine;dizziness;reduced urination,Dehydration
+acid regurgitation;chest discomfort;chronic cough;heartburn;nausea;painful swallowing;sore throat,Gastroesophageal Reflux (GERD)
+fatigue;pale skin;rapid heartbeat,Iron-Deficiency Anemia
+fatigue;mucus production;pale skin;shortness of breath,Iron-Deficiency Anemia
+body aches;dry cough;fatigue;fever;headache;loss of taste or smell;sore throat,COVID-19
+burning urination;frequent urination,Urinary Tract Infection
+mild fever;sneezing;sore throat;watery eyes,Common Cold
+dizziness;feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+chills;fatigue;headache;sore throat,Influenza (Flu)
+cold hands and feet;fatigue;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+blurred vision;dizziness;fatigue;nausea;sensitivity to light;severe headache,Migraine
+facial pain;fatigue;headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+brittle nails;headache;pale skin;weakness,Iron-Deficiency Anemia
+confusion;cough;nasal congestion;sneezing;sore throat,Common Cold
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+dizziness;fatigue;high fever;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+chills;headache;loss of appetite;painful swallowing;red spots on palate;swollen lymph nodes;wheezing,Strep Throat
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+burning urination;frequent urination;mild fever,Urinary Tract Infection
+burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+cough;headache;mild fever;nasal congestion;tooth pain,Sinusitis
+fatigue;fever;shortness of breath,COVID-19
+brittle nails;dizziness;fatigue;high fever;pale skin;shortness of breath,Iron-Deficiency Anemia
+severe sore throat;swollen lymph nodes;wheezing,Strep Throat
+cough;dry mouth;itchy eyes;sneezing;watery eyes,Seasonal Allergies
+body aches;cough;fatigue;runny nose;sore throat;sweating,Influenza (Flu)
+body aches;fatigue;headache;runny nose;sore throat,Influenza (Flu)
+chest discomfort;chills;persistent cough,Bronchitis
+dark urine;dizziness;dry mouth;headache;thirst,Dehydration
+chest discomfort;dizziness;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;chills;diarrhea;fatigue;mild fever;nausea,Food Poisoning
+acid regurgitation;chest discomfort;sore throat,Gastroesophageal Reflux (GERD)
+body aches;cough;headache;high fever;runny nose,Influenza (Flu)
+cold hands and feet;headache;shortness of breath;weakness,Iron-Deficiency Anemia
+cough;itchy eyes;mucus production;runny nose;sneezing;watery eyes,Seasonal Allergies
+dark urine;dizziness;dry mouth;reduced urination;thirst;trembling,Dehydration
+dry cough;fever;loss of taste or smell;shortness of breath,COVID-19
+abdominal pain;diarrhea;mild fever;swollen lymph nodes;vomiting,Food Poisoning
+chest discomfort;feeling of dread;sweating;trembling,Anxiety / Panic Attack
+shortness of breath;sneezing;trembling,Anxiety / Panic Attack
+cough;fatigue;headache;loss of appetite,Influenza (Flu)
+cloudy urine;dizziness;shortness of breath;sweating,Anxiety / Panic Attack
+dry mouth;thirst,Dehydration
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+blood in urine;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+fatigue;itchy eyes;runny nose;sneezing;trembling;watery eyes,Seasonal Allergies
+fatigue;mucus production,Bronchitis
+cough;dizziness;numbness or tingling;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+body aches;feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;diarrhea;vomiting,Food Poisoning
+body aches;high fever;runny nose,Influenza (Flu)
+back pain;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+cold hands and feet;dizziness;fatigue;nausea;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+cold hands and feet;fatigue;headache;pale skin;rapid heartbeat;weakness,Iron-Deficiency Anemia
+fatigue;itchy eyes;nasal congestion;runny nose,Seasonal Allergies
+chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+facial pain;fatigue;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+blood in urine;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever;sweating,Urinary Tract Infection
+chills;fever;headache;loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+fever;loss of appetite;severe sore throat,Strep Throat
+numbness or tingling;shortness of breath;trembling,Anxiety / Panic Attack
+nausea;sensitivity to light;vomiting,Migraine
+painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+burning urination;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+itchy eyes;itchy throat;nasal congestion;runny nose;sneezing,Seasonal Allergies
+chills;fever;loss of appetite;painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+fatigue;itchy throat;rapid heartbeat;sneezing;watery eyes,Seasonal Allergies
+chills;cough;fatigue,Influenza (Flu)
+burning urination;frequent urination;lower abdominal pain;mucus production,Urinary Tract Infection
+facial pain;headache;nasal congestion;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+body aches;diarrhea;dry cough;fever;loss of taste or smell,COVID-19
+fatigue;mucus production,Bronchitis
+body aches;chills;cough;fatigue;high fever,Influenza (Flu)
+nasal congestion;runny nose;sneezing;sore throat,Common Cold
+blood in urine;burning urination;cloudy urine;lower abdominal pain;thirst,Urinary Tract Infection
+fatigue;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+dark urine;dizziness;dry mouth;fatigue;headache;reduced urination;thirst,Dehydration
+chest discomfort;fatigue;high fever;persistent cough;wheezing,Bronchitis
+acid regurgitation;chest discomfort;chronic cough;fever;heartburn,Gastroesophageal Reflux (GERD)
+burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+chills;fever;loss of appetite;severe sore throat,Strep Throat
+cold hands and feet;dizziness;fatigue;mild fever;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+abdominal pain;acid regurgitation;diarrhea;loss of appetite;vomiting,Food Poisoning
+abdominal pain;chills;fatigue;vomiting,Food Poisoning
+burning urination;fatigue;frequent urination,Urinary Tract Infection
+headache;mild fever;runny nose;sneezing,Common Cold
+chills;fever;loss of appetite;red spots on palate;severe sore throat,Strep Throat
+body aches;chills;cough;fatigue;headache;loss of appetite;sweating,Influenza (Flu)
+chest discomfort;fatigue;mucus production;persistent cough;shortness of breath;wheezing,Bronchitis
+abdominal pain;diarrhea;fatigue;loss of appetite;nausea;vomiting,Food Poisoning
+dark urine;dizziness;dry mouth;reduced urination,Dehydration
+abdominal pain;mild fever;sensitivity to sound;vomiting,Food Poisoning
+fatigue;mild fever;persistent cough;shortness of breath;thick nasal discharge,Bronchitis
+loss of appetite;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;feeling of dread;loss of appetite;nausea;numbness or tingling;shortness of breath;sweating,Anxiety / Panic Attack
+cough;fatigue;headache;mild fever;nasal congestion;reduced sense of smell,Sinusitis
+back pain;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+acid regurgitation;chest discomfort;difficulty swallowing;sore throat,Gastroesophageal Reflux (GERD)
+abdominal pain;fatigue;runny nose;sore throat;watery eyes,Common Cold
+chills;cough;high fever;sore throat;sweating,Influenza (Flu)
+chest discomfort;fatigue;mucus production;persistent cough;shortness of breath,Bronchitis
+confusion;dark urine;dizziness;dry mouth;fatigue;nasal congestion;thirst,Dehydration
+dark urine;dizziness;dry mouth;fatigue;headache;red spots on palate;reduced urination;thirst,Dehydration
+fever;loss of appetite;painful swallowing;severe sore throat,Strep Throat
+cold hands and feet;fatigue;pale skin;shortness of breath,Iron-Deficiency Anemia
+fever;loss of appetite;mild fever;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat,Iron-Deficiency Anemia
+dry mouth;headache;thirst,Dehydration
+brittle nails;dizziness;fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+back pain;burning urination;lower abdominal pain;mild fever;trembling,Urinary Tract Infection
+nausea;sweating;trembling,Anxiety / Panic Attack
+sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+brittle nails;dizziness;pale skin;shortness of breath,Iron-Deficiency Anemia
+dark urine;dizziness;headache;reduced urination;thirst,Dehydration
+abdominal pain;chills;diarrhea;headache;loss of appetite;nausea;rapid heartbeat;vomiting,Food Poisoning
+facial pain;fatigue;headache;nasal congestion;thick nasal discharge,Sinusitis
+brittle nails;fatigue;pale skin;rapid heartbeat,Iron-Deficiency Anemia
+abdominal pain;diarrhea;mild fever;nausea;vomiting,Food Poisoning
+chest discomfort;fatigue;mild fever;persistent cough;sore throat,Bronchitis
+back pain;burning urination;cloudy urine;frequent urination;loss of taste or smell,Urinary Tract Infection
+dizziness;dry mouth;reduced urination,Dehydration
+nausea;numbness or tingling;shortness of breath;trembling,Anxiety / Panic Attack
+dizziness;fatigue;nausea;severe headache;vomiting,Migraine
+facial pain;fatigue;headache;reduced sense of smell;tooth pain,Sinusitis
+diarrhea;dry cough;fever;loss of taste or smell;sore throat,COVID-19
+chest discomfort;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+abdominal pain;diarrhea;vomiting,Food Poisoning
+feeling of dread;nausea;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+cough;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;difficulty swallowing;sore throat,Gastroesophageal Reflux (GERD)
+chest discomfort;fatigue;mucus production;persistent cough;wheezing,Bronchitis
+confusion;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+dizziness;dry mouth;rapid heartbeat,Dehydration
+body aches;fatigue;headache;runny nose;sore throat,Influenza (Flu)
+confusion;dark urine;dizziness;dry mouth;headache;high fever;thirst,Dehydration
+body aches;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+body aches;chills;cough;fatigue;high fever,Influenza (Flu)
+chills;fever;frequent urination;loss of appetite;severe sore throat;swollen lymph nodes,Strep Throat
+fever;severe sore throat,Strep Throat
+fatigue;mucus production;nasal congestion;persistent cough;wheezing,Bronchitis
+body aches;dry cough;fatigue;fever;loss of taste or smell,COVID-19
+body aches;cough;fatigue;high fever;loss of appetite;sore throat,Influenza (Flu)
+chest discomfort;chills;fatigue;persistent cough;shortness of breath;wheezing,Bronchitis
+chest discomfort;chills;fatigue;wheezing,Bronchitis
+body aches;cough;fatigue;high fever;loss of appetite;runny nose,Influenza (Flu)
+fever;headache;severe sore throat;swollen lymph nodes,Strep Throat
+burning urination;cloudy urine;cold hands and feet;frequent urination,Urinary Tract Infection
+dizziness;feeling of dread;shortness of breath;sweating,Anxiety / Panic Attack
+body aches;dry cough;fever;loss of taste or smell,COVID-19
+diarrhea;fatigue;headache;loss of taste or smell;sore throat,COVID-19
+chest discomfort;dizziness;feeling of dread;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+fatigue;itchy eyes;runny nose;watery eyes,Seasonal Allergies
+cold hands and feet;confusion;pale skin;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+back pain;blood in urine;burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+cough;high fever;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+burning urination;frequent urination;lower abdominal pain;reduced sense of smell,Urinary Tract Infection
+fever;headache;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+chest discomfort;confusion;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+confusion;fatigue;headache;pale skin;rapid heartbeat;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;dark urine;difficulty swallowing;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever;persistent cough,Urinary Tract Infection
+chest discomfort;chills;fatigue;mucus production;persistent cough;wheezing,Bronchitis
+back pain;burning urination;frequent urination;mild fever;sensitivity to light,Urinary Tract Infection
+diarrhea;dry cough;fever;headache,COVID-19
+brittle nails;fatigue;feeling of dread;pale skin;shortness of breath,Iron-Deficiency Anemia
+chills;diarrhea;mild fever;shortness of breath;vomiting,Food Poisoning
+cold hands and feet;fatigue;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+cough;facial pain;fatigue;headache;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+nasal congestion;runny nose;sneezing;sore throat;vomiting;watery eyes,Common Cold
+chest discomfort;dizziness;fatigue;mucus production;persistent cough,Bronchitis
+chest discomfort;cough;numbness or tingling;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+facial pain;nasal congestion;tooth pain,Sinusitis
+dizziness;nausea;sensitivity to light;severe headache,Migraine
+blood in urine;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+dizziness;rapid heartbeat;sweating,Anxiety / Panic Attack
+body aches;chills;cough;high fever;runny nose,Influenza (Flu)
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+body aches;chills;high fever;mucus production;sweating,Influenza (Flu)
+dizziness;facial pain;headache;thick nasal discharge,Sinusitis
+diarrhea;dry cough;fatigue;sore throat,COVID-19
+dizziness;nausea;sensitivity to light;severe headache,Migraine
+mucus production;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+diarrhea;fatigue;headache;loss of taste or smell;shortness of breath,COVID-19
+nasal congestion;runny nose;sneezing,Common Cold
+cough;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+body aches;dry cough;fatigue;loss of taste or smell,COVID-19
+abdominal pain;diarrhea;fatigue;headache;loss of appetite;mild fever;vomiting,Food Poisoning
+dizziness;dry mouth;shortness of breath;weakness,Iron-Deficiency Anemia
+blurred vision;sensitivity to light;severe headache,Migraine
+chest discomfort;mucus production;red spots on palate;wheezing,Bronchitis
+dark urine;dry mouth;fatigue;headache;mucus production,Dehydration
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+back pain;blood in urine;burning urination;cloudy urine;fatigue;frequent urination;mild fever,Urinary Tract Infection
+chest discomfort;chills;mucus production,Bronchitis
+body aches;chills;cough;headache;runny nose;sore throat,Influenza (Flu)
+fever;painful swallowing;swollen lymph nodes,Strep Throat
+burning urination;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chills;diarrhea;loss of appetite;vomiting,Food Poisoning
+feeling of dread;fever;headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+cough;runny nose;sneezing;sore throat,Common Cold
+dizziness;feeling of dread;itchy eyes;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+numbness or tingling;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;diarrhea;headache;loss of appetite;nausea;vomiting,Food Poisoning
+burning urination;frequent urination,Urinary Tract Infection
+nausea;sensitivity to light;severe headache;vomiting,Migraine
+itchy eyes;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+chills;cough;high fever;runny nose;sore throat,Influenza (Flu)
+rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+dizziness;nausea;sensitivity to sound;severe headache;watery eyes,Migraine
+cough;itchy eyes;itchy throat;runny nose;watery eyes,Seasonal Allergies
+cough;headache;mild fever;nasal congestion,Sinusitis
+nausea;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+nasal congestion;runny nose;sneezing;thick nasal discharge,Seasonal Allergies
+facial pain;nasal congestion;thick nasal discharge,Sinusitis
+fatigue;nasal congestion;runny nose;sore throat,Common Cold
+fatigue;nausea;sensitivity to light;sensitivity to sound,Migraine
+fever;headache;painful swallowing;red spots on palate;swollen lymph nodes;tooth pain,Strep Throat
+confusion;dark urine;dizziness;dry mouth;fatigue;loss of appetite;thirst,Dehydration
+difficulty swallowing;mild fever;runny nose;sore throat,Common Cold
+dark urine;dizziness;dry mouth;mild fever;reduced urination,Dehydration
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+feeling of dread;nausea;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+facial pain;headache;high fever;reduced sense of smell;tooth pain,Sinusitis
+body aches;chills;cough;fatigue;sore throat,Influenza (Flu)
+cough;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+blood in urine;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+chest discomfort;chills;fatigue;mucus production;persistent cough;shortness of breath,Bronchitis
+dizziness;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+dark urine;dizziness;pale skin;thirst,Dehydration
+body aches;chills;cough;fatigue;high fever;sweating,Influenza (Flu)
+blurred vision;nausea;severe headache,Migraine
+dry cough;fever;lower abdominal pain,COVID-19
+chest discomfort;fatigue;mucus production;persistent cough;sore throat,Bronchitis
+facial pain;nasal congestion;reduced sense of smell,Sinusitis
+nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+chills;fever;headache;painful swallowing;severe headache;severe sore throat;swollen lymph nodes,Strep Throat
+blood in urine;burning urination;lower abdominal pain,Urinary Tract Infection
+headache;lower abdominal pain;mild fever;nasal congestion;runny nose;sore throat,Common Cold
+abdominal pain;chills;nausea;vomiting,Food Poisoning
+dark urine;headache;thirst,Dehydration
+back pain;burning urination;fatigue;frequent urination;mild fever,Urinary Tract Infection
+abdominal pain;diarrhea;fatigue;headache;vomiting,Food Poisoning
+burning urination;fatigue;frequent urination;mild fever,Urinary Tract Infection
+numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+body aches;fatigue;loss of appetite,Influenza (Flu)
+acid regurgitation;chest discomfort;chronic cough,Gastroesophageal Reflux (GERD)
+fatigue;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;tooth pain;watery eyes,Seasonal Allergies
+cough;dizziness;fatigue;headache;mild fever;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+chest discomfort;diarrhea;headache;loss of appetite;vomiting,Food Poisoning
+fatigue;headache;nasal congestion,Sinusitis
+dark urine;dizziness;headache;reduced urination;thirst,Dehydration
+chest discomfort;dark urine;dizziness;dry mouth;headache;thirst,Dehydration
+fever;loss of taste or smell,COVID-19
+fatigue;nausea;sensitivity to light;severe headache,Migraine
+fatigue;nasal congestion;runny nose;sneezing,Common Cold
+dark urine;dizziness;dry mouth;fatigue,Dehydration
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn;lower abdominal pain,Gastroesophageal Reflux (GERD)
+chills;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+burning urination;cloudy urine;fatigue;lower abdominal pain,Urinary Tract Infection
+confusion;dark urine;dizziness;dry mouth;fatigue,Dehydration
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+facial pain;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+itchy eyes;runny nose;watery eyes,Seasonal Allergies
+dizziness;nausea;sensitivity to light;severe headache,Migraine
+body aches;chills;fatigue;high fever;sweating,Influenza (Flu)
+confusion;dark urine;dizziness;reduced urination;thirst,Dehydration
+dark urine;dry mouth;headache;reduced urination;thirst,Dehydration
+acid regurgitation;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+confusion;dizziness;dry mouth;fatigue;headache;reduced urination;sensitivity to light,Dehydration
+cough;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+blurred vision;fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating,Anxiety / Panic Attack
+itchy eyes;pale skin;runny nose;sneezing;watery eyes,Seasonal Allergies
+acid regurgitation;chest discomfort;cough;heartburn,Gastroesophageal Reflux (GERD)
+dizziness;feeling of dread;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+confusion;dark urine;dizziness;dry mouth;sweating,Dehydration
+abdominal pain;diarrhea;fatigue;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+chest discomfort;mucus production;persistent cough,Bronchitis
+fatigue;mucus production;persistent cough;severe sore throat;sore throat,Bronchitis
+facial pain;headache;mild fever;nasal congestion;tooth pain,Sinusitis
+cold hands and feet;dizziness;fatigue;headache;lower abdominal pain;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+blood in urine;burning urination;cloudy urine;frequent urination,Urinary Tract Infection
+nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+burning urination;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+diarrhea;dry cough;loss of taste or smell,COVID-19
+fever;loss of appetite;nausea;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+acid regurgitation;chest discomfort,Gastroesophageal Reflux (GERD)
+facial pain;fatigue;frequent urination;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;shortness of breath;sore throat;wheezing,Bronchitis
+dizziness;nausea;severe headache;vomiting,Migraine
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+facial pain;headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+body aches;fatigue;loss of taste or smell;shortness of breath;sore throat,COVID-19
+nasal congestion;runny nose;sneezing;sore throat,Common Cold
+body aches;burning urination;frequent urination;mild fever,Urinary Tract Infection
+cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+brittle nails;dizziness;pale skin;weakness,Iron-Deficiency Anemia
+fatigue;headache;shortness of breath;weakness,Iron-Deficiency Anemia
+burning urination;frequent urination;lower abdominal pain;painful swallowing,Urinary Tract Infection
+dark urine;dizziness,Dehydration
+facial pain;fatigue;headache;mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+dark urine;dizziness;headache;vomiting,Dehydration
+dizziness;fatigue;shortness of breath;weakness,Iron-Deficiency Anemia
+burning urination;cough;facial pain;headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+body aches;dry cough;fever;loss of taste or smell,COVID-19
+cough;itchy eyes;runny nose;sneezing,Seasonal Allergies
+chest discomfort;fatigue;mucus production,Bronchitis
+burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+fatigue;mucus production;persistent cough;sore throat,Bronchitis
+mild fever;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+cough;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+dark urine;dizziness;dry mouth;sensitivity to sound;thirst,Dehydration
+dizziness;fatigue;sensitivity to light;sensitivity to sound;severe headache,Migraine
+dizziness;nausea;severe headache;vomiting,Migraine
+facial pain;fatigue;headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+cloudy urine;fatigue;fever;loss of taste or smell;shortness of breath;sore throat,COVID-19
+nausea;severe headache,Migraine
+acid regurgitation;diarrhea;fatigue;nausea;vomiting,Food Poisoning
+body aches;dry cough;fatigue;swollen lymph nodes,COVID-19
+abdominal pain;diarrhea;fatigue;loss of appetite;nausea,Food Poisoning
+chills;fatigue;persistent cough;shortness of breath;wheezing,Bronchitis
+cough;nasal congestion;runny nose;sore throat;watery eyes,Common Cold
+itchy eyes;watery eyes,Seasonal Allergies
+body aches;cough;high fever,Influenza (Flu)
+headache;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+chest discomfort;chills;fatigue;mucus production,Bronchitis
+confusion;dizziness;headache;thirst,Dehydration
+body aches;chills;cough;fatigue;headache;high fever;sore throat;watery eyes,Influenza (Flu)
+acid regurgitation;chest discomfort;nausea,Gastroesophageal Reflux (GERD)
+fatigue;nasal congestion;sneezing,Common Cold
+acid regurgitation;chronic cough;heartburn;nausea,Gastroesophageal Reflux (GERD)
+mucus production;persistent cough;sore throat,Bronchitis
+blurred vision;nausea;sensitivity to light,Migraine
+cough;runny nose;sneezing;watery eyes,Seasonal Allergies
+feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;diarrhea;headache;loss of appetite;rapid heartbeat;vomiting,Food Poisoning
+abdominal pain;chest discomfort;fatigue;mild fever;persistent cough;wheezing,Bronchitis
+dry cough;fatigue;fever;loss of taste or smell;watery eyes,COVID-19
+loss of taste or smell;numbness or tingling;shortness of breath;trembling,Anxiety / Panic Attack
+burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+abdominal pain;brittle nails;diarrhea;fatigue;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+fatigue;mild fever;persistent cough,Bronchitis
+chest discomfort;difficulty swallowing;heartburn;sore throat;trembling,Gastroesophageal Reflux (GERD)
+fatigue;mild fever;mucus production;shortness of breath;sore throat,Bronchitis
+cold hands and feet;difficulty swallowing;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+chills;fatigue;runny nose;sore throat,Influenza (Flu)
+dry cough;fatigue;loss of taste or smell;sore throat,COVID-19
+body aches;chills;cough;high fever;loss of appetite;swollen lymph nodes,Influenza (Flu)
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+cough;high fever;loss of appetite;runny nose,Influenza (Flu)
+fever;red spots on palate;swollen lymph nodes;weakness,Strep Throat
+body aches;chills;cough;fatigue;high fever;loss of appetite,Influenza (Flu)
+chest discomfort;chronic cough;heartburn;sore throat;tooth pain,Gastroesophageal Reflux (GERD)
+abdominal pain;loss of appetite;mild fever;nausea;shortness of breath,Food Poisoning
+dizziness;shortness of breath;weakness,Iron-Deficiency Anemia
+fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;chills;cough;fatigue;high fever,Influenza (Flu)
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+brittle nails;dizziness;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+headache;nasal congestion;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+blood in urine;facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+back pain;burning urination;cloudy urine;fatigue;lower abdominal pain,Urinary Tract Infection
+itchy eyes;nasal congestion;watery eyes,Seasonal Allergies
+cough;itchy eyes;nasal congestion;sneezing,Seasonal Allergies
+confusion;dark urine;dizziness;dry mouth;reduced sense of smell;reduced urination,Dehydration
+abdominal pain;chills;diarrhea,Food Poisoning
+fatigue;itchy throat;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;back pain;chest discomfort;difficulty swallowing;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+chills;fever;headache;loss of appetite;painful swallowing;severe sore throat,Strep Throat
+chest discomfort;mucus production,Bronchitis
+blood in urine;burning urination;lower abdominal pain;mild fever,Urinary Tract Infection
+fatigue;headache;pale skin,Iron-Deficiency Anemia
+dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+burning urination;dizziness;reduced urination;thirst,Dehydration
+acid regurgitation;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+dark urine;dizziness;dry mouth;thirst,Dehydration
+chills;cough;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+feeling of dread;rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+chest discomfort;mucus production;persistent cough;sore throat;sweating;wheezing,Bronchitis
+dark urine;dry mouth;headache,Dehydration
+cold hands and feet;dizziness;fatigue;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+confusion;dark urine;dry mouth;reduced urination;thirst,Dehydration
+acid regurgitation;chest discomfort,Gastroesophageal Reflux (GERD)
+chest discomfort;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+facial pain;fatigue;headache;mild fever;thick nasal discharge;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;difficulty swallowing,Gastroesophageal Reflux (GERD)
+headache;mild fever;sneezing;sore throat,Common Cold
+shortness of breath;sweating;trembling,Anxiety / Panic Attack
+facial pain;nasal congestion;thick nasal discharge,Sinusitis
+chest discomfort;dizziness;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+back pain;burning urination;cloudy urine;frequent urination;mild fever,Urinary Tract Infection
+facial pain;thick nasal discharge,Sinusitis
+body aches;chills;cough;fatigue;high fever;runny nose,Influenza (Flu)
+confusion;dry mouth;thirst,Dehydration
+brittle nails;cold hands and feet;dizziness;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+dark urine;dizziness;dry mouth;severe sore throat;thirst,Dehydration
+fatigue;loss of appetite;mild fever;mucus production;persistent cough;sore throat,Bronchitis
+cough;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+cough;facial pain;fatigue;headache;thick nasal discharge,Sinusitis
+fever;swollen lymph nodes,Strep Throat
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;chills;fatigue;mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+body aches;chills;cough;sweating,Influenza (Flu)
+runny nose;sore throat,Common Cold
+cold hands and feet;headache;mucus production;pale skin;shortness of breath,Iron-Deficiency Anemia
+fatigue;fever;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+diarrhea;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+chills;headache;painful swallowing;severe sore throat;swollen lymph nodes;trembling,Strep Throat
+diarrhea;fatigue;headache;loss of taste or smell;shortness of breath;sneezing;sore throat,COVID-19
+dark urine;dry mouth;headache;reduced urination;thirst,Dehydration
+blurred vision;cough;facial pain;headache;mild fever;nasal congestion;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;nausea,Gastroesophageal Reflux (GERD)
+chills;fever;loss of appetite;numbness or tingling;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+cough;dizziness;nasal congestion;sneezing,Common Cold
+chills;fever;headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+body aches;chills;cough;fatigue;headache;high fever;sweating,Influenza (Flu)
+body aches;chills;cough;headache;high fever;loss of appetite;runny nose;sweating,Influenza (Flu)
+mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+facial pain;fatigue;mild fever;nasal congestion,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+chest discomfort;dizziness;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;fatigue;loss of appetite;vomiting,Food Poisoning
+fatigue;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+nausea;severe headache;vomiting,Migraine
+acid regurgitation;dark urine;dizziness;dry mouth,Dehydration
+chills;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+itchy eyes;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+cough;runny nose;sneezing,Common Cold
+cough;fatigue;high fever,Influenza (Flu)
+burning urination;frequent urination;lower abdominal pain;reduced urination,Urinary Tract Infection
+acid regurgitation;chest discomfort;chronic cough;feeling of dread;nausea;sore throat,Gastroesophageal Reflux (GERD)
+shortness of breath;weakness,Iron-Deficiency Anemia
+facial pain;fatigue;headache;nasal congestion;tooth pain,Sinusitis
+confusion;dark urine;dizziness;dry mouth;reduced urination;thirst,Dehydration
+chills;fatigue;mild fever;persistent cough;wheezing,Bronchitis
+fatigue;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+facial pain;headache;thick nasal discharge,Sinusitis
+body aches;dry cough;loss of taste or smell;sore throat,COVID-19
+rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;cloudy urine;diarrhea;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+confusion;dark urine;dry mouth;fatigue;thirst,Dehydration
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+confusion;dark urine;dizziness;reduced urination;thirst,Dehydration
+chronic cough;cough;facial pain;headache;mild fever;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+cough;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+acid regurgitation;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+dizziness;dry mouth;fatigue;headache;thirst,Dehydration
+abdominal pain;dry cough;headache;loss of taste or smell,COVID-19
+mild fever;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+burning urination;dizziness;dry mouth,Dehydration
+confusion;dark urine;dizziness;dry mouth;facial pain;fatigue;headache;reduced urination,Dehydration
+chest discomfort;feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling;weakness,Anxiety / Panic Attack
+cough;fatigue;headache;high fever;loss of appetite;sore throat,Influenza (Flu)
+brittle nails;fatigue;headache;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+nausea;sensitivity to light;severe headache;vomiting,Migraine
+body aches;chills;loss of appetite;sweating,Influenza (Flu)
+body aches;dry cough;fatigue;fever;headache;loss of taste or smell,COVID-19
+cold hands and feet;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+chest discomfort;fatigue;mild fever;mucus production;shortness of breath,Bronchitis
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell,Sinusitis
+confusion;dark urine;dry mouth;headache;reduced urination;thirst,Dehydration
+back pain;blood in urine;burning urination;frequent urination;mild fever;reduced urination,Urinary Tract Infection
+chest discomfort;fatigue;mucus production;persistent cough;sore throat;vomiting,Bronchitis
+cough;headache;high fever;sore throat,Influenza (Flu)
+abdominal pain;diarrhea;loss of appetite;nausea;vomiting,Food Poisoning
+brittle nails;cold hands and feet;fatigue;pale skin,Iron-Deficiency Anemia
+nausea;sensitivity to light;severe headache,Migraine
+dark urine;headache;reduced urination;thirst,Dehydration
+cough;itchy eyes;itchy throat;runny nose;watery eyes,Seasonal Allergies
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+fatigue;sensitivity to light;severe headache;vomiting,Migraine
+fever;loss of taste or smell;sore throat,COVID-19
+chest discomfort;chills;fatigue;mucus production;persistent cough;sore throat;wheezing,Bronchitis
+cough;headache;nasal congestion;runny nose;sneezing;watery eyes,Common Cold
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+body aches;dry cough;fatigue;fever;loss of appetite;shortness of breath;sore throat,COVID-19
+numbness or tingling;painful swallowing;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+itchy eyes;itchy throat;watery eyes,Seasonal Allergies
+abdominal pain;chills;loss of appetite;mucus production;nausea,Food Poisoning
+headache;painful swallowing;swollen lymph nodes,Strep Throat
+chest discomfort;dizziness;nausea;numbness or tingling;rapid heartbeat;shortness of breath;sweating,Anxiety / Panic Attack
+acid regurgitation;chest discomfort;nausea,Gastroesophageal Reflux (GERD)
+chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+diarrhea;dry cough;fatigue;fever;loss of taste or smell;sore throat,COVID-19
+chest discomfort;facial pain;heartburn;nausea,Gastroesophageal Reflux (GERD)
+dry cough;fatigue;fever;headache;itchy eyes,COVID-19
+rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+headache;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+cough;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;fatigue;mucus production;sore throat,Bronchitis
+body aches;chills;fatigue;loss of appetite;runny nose;sore throat;sweating,Influenza (Flu)
+dark urine;dizziness;headache,Dehydration
+abdominal pain;diarrhea;headache;loss of appetite;nausea;vomiting,Food Poisoning
+itchy eyes;sneezing;watery eyes,Seasonal Allergies
+body aches;fatigue;high fever;sore throat;weakness,Influenza (Flu)
+acid regurgitation;chest discomfort;difficulty swallowing,Gastroesophageal Reflux (GERD)
+abdominal pain;chills;nausea;sneezing;vomiting,Food Poisoning
+acid regurgitation;fever;loss of appetite;severe sore throat;swollen lymph nodes,Strep Throat
+chills;cough;headache;high fever,Influenza (Flu)
+sensitivity to light;sensitivity to sound;severe headache,Migraine
+acid regurgitation;chest discomfort;chronic cough;sore throat,Gastroesophageal Reflux (GERD)
+nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+cough;itchy eyes;itchy throat;nasal congestion;runny nose;watery eyes,Seasonal Allergies
+dark urine;dry mouth;headache,Dehydration
+dizziness;dry mouth;fatigue;headache;loss of taste or smell;reduced urination,Dehydration
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+cold hands and feet;fatigue;painful swallowing;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;sore throat,Bronchitis
+chest discomfort;fatigue;mild fever;mucus production;shortness of breath,Bronchitis
+brittle nails;cold hands and feet;dizziness;headache;pale skin;rapid heartbeat;weakness,Iron-Deficiency Anemia
+dark urine;dizziness;headache;reduced urination,Dehydration
+chest discomfort;dizziness;feeling of dread;sweating;trembling,Anxiety / Panic Attack
+confusion;dark urine;dizziness;dry mouth;rapid heartbeat;thirst,Dehydration
+dizziness;nausea;numbness or tingling;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+brittle nails;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+abdominal pain;diarrhea;headache;mild fever;nausea;vomiting,Food Poisoning
+cold hands and feet;fatigue;shortness of breath;weakness;wheezing,Iron-Deficiency Anemia
+brittle nails;fatigue;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+dizziness;shortness of breath;sweating,Anxiety / Panic Attack
+burning urination;chills;fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+chills;fatigue;high fever;runny nose,Influenza (Flu)
+cough;fatigue;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+abdominal pain;chills;vomiting;watery eyes,Food Poisoning
+itchy throat;sneezing;watery eyes,Seasonal Allergies
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+confusion;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+confusion;dark urine;dizziness;dry mouth;reduced urination;thirst,Dehydration
+facial pain;fatigue;headache;nasal congestion;thick nasal discharge,Sinusitis
+brittle nails;cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+diarrhea;dry cough;fatigue;headache;loss of taste or smell,COVID-19
+fever;loss of taste or smell;runny nose,COVID-19
+cough;fatigue;itchy eyes;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+lower abdominal pain;nasal congestion;runny nose;watery eyes,Common Cold
+confusion;nasal congestion;sneezing;sore throat,Common Cold
+blurred vision;nausea;sensitivity to sound;severe headache,Migraine
+cough;fatigue;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+fatigue;headache;shortness of breath;weakness,Iron-Deficiency Anemia
+feeling of dread;shortness of breath;thirst;trembling,Anxiety / Panic Attack
+dark urine;dizziness;fatigue;thirst,Dehydration
+cough;facial pain;headache;high fever;mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+dizziness;fatigue;high fever;weakness,Iron-Deficiency Anemia
+burning urination;fatigue;frequent urination;itchy eyes;lower abdominal pain,Urinary Tract Infection
+burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+cough;mild fever;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+confusion;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+abdominal pain;diarrhea;nausea;vomiting,Food Poisoning
+chest discomfort;difficulty swallowing;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+body aches;chills;fatigue;high fever;sweating,Influenza (Flu)
+chills;fever;headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;itchy eyes;nasal congestion;runny nose;sneezing,Seasonal Allergies
+chest discomfort;dizziness;numbness or tingling;pale skin;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+brittle nails;cough;itchy eyes;runny nose,Seasonal Allergies
+nausea;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+nasal congestion;sore throat;watery eyes,Common Cold
+abdominal pain;chills;diarrhea;nausea;vomiting,Food Poisoning
+dark urine;dizziness;dry mouth;nasal congestion;reduced urination;thirst,Dehydration
+facial pain;fatigue;headache;nasal congestion;thick nasal discharge,Sinusitis
+dry cough;fatigue;fever;loss of taste or smell;sore throat,COVID-19
+cough;facial pain;headache;mild fever;nasal congestion,Sinusitis
+body aches;dry cough;fatigue;fever,COVID-19
+blurred vision;cough;headache;mild fever;nasal congestion;sneezing;sore throat;watery eyes,Common Cold
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+body aches;cough;fatigue;headache;loss of appetite,Influenza (Flu)
+burning urination;cloudy urine;lower abdominal pain,Urinary Tract Infection
+cold hands and feet;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+cough;facial pain;headache;mild fever;nasal congestion;tooth pain,Sinusitis
+chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+confusion;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+itchy eyes;itchy throat;pale skin;runny nose;sneezing;watery eyes,Seasonal Allergies
+dizziness;nausea;rapid heartbeat;severe sore throat;shortness of breath;trembling,Anxiety / Panic Attack
+body aches;chills;sore throat,Influenza (Flu)
+abdominal pain;diarrhea;loss of appetite,Food Poisoning
+body aches;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+abdominal pain;dizziness;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+burning urination;lower abdominal pain,Urinary Tract Infection
+dry cough;dry mouth;fever;headache;loss of taste or smell,COVID-19
+diarrhea;fatigue;headache;nausea,Food Poisoning
+body aches;chills;cough;fatigue;high fever;sore throat,Influenza (Flu)
+dark urine;dizziness;dry mouth;sweating;thirst,Dehydration
+chest discomfort;chills;mild fever;mucus production;persistent cough;sore throat;wheezing,Bronchitis
+abdominal pain;diarrhea;headache;nausea;vomiting,Food Poisoning
+fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+chest discomfort;chronic cough;nausea;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+chest discomfort;feeling of dread;shortness of breath;trembling,Anxiety / Panic Attack
+body aches;chills;cough;fatigue;headache;high fever;mucus production;runny nose;sore throat,Influenza (Flu)
+fatigue;mucus production;persistent cough;wheezing,Bronchitis
+body aches;chills;cough;fatigue;high fever;runny nose,Influenza (Flu)
+painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+blood in urine;burning urination;cloudy urine;fatigue;lower abdominal pain,Urinary Tract Infection
+chest discomfort;feeling of dread;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+dry cough;fatigue;headache;high fever;loss of taste or smell,COVID-19
+fatigue;headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+back pain;burning urination;frequent urination;lower abdominal pain;shortness of breath,Urinary Tract Infection
+dry cough;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+chest discomfort;difficulty swallowing;heartburn;sore throat;thick nasal discharge,Gastroesophageal Reflux (GERD)
+dry cough;fatigue;loss of taste or smell;shortness of breath;sneezing,COVID-19
+fever;headache;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+acid regurgitation;chest discomfort;sore throat,Gastroesophageal Reflux (GERD)
+acid regurgitation;heartburn;severe headache,Gastroesophageal Reflux (GERD)
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+brittle nails;burning urination;lower abdominal pain,Urinary Tract Infection
+cough;itchy eyes;runny nose;sneezing,Seasonal Allergies
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;thick nasal discharge,Bronchitis
+facial pain;fatigue;headache,Sinusitis
+abdominal pain;diarrhea;nausea;vomiting,Food Poisoning
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+cough;itchy eyes;itchy throat;nasal congestion;watery eyes,Seasonal Allergies
+chest discomfort;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+fatigue;nausea;sensitivity to light;severe headache;vomiting,Migraine
+fever;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+fever;headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+acid regurgitation;chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+cough;fatigue;nasal congestion;runny nose;sore throat,Common Cold
+chills;fever;headache;painful swallowing;shortness of breath,Strep Throat
+dizziness;nausea;sweating;trembling,Anxiety / Panic Attack
+nausea;shortness of breath;sweating,Anxiety / Panic Attack
+diarrhea;dry cough;fatigue;fever;headache;shortness of breath;sore throat,COVID-19
+fatigue;lower abdominal pain;sensitivity to light;sensitivity to sound;severe headache,Migraine
+headache;pale skin;weakness;wheezing,Iron-Deficiency Anemia
+itchy eyes;itchy throat;red spots on palate;runny nose;sneezing,Seasonal Allergies
+cough;facial pain;headache,Sinusitis
+fever;headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;chills;cough;high fever;runny nose;sweating,Influenza (Flu)
+dark urine;headache;thirst,Dehydration
+dry cough;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+chills;loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+body aches;chills;cough;fatigue;headache;high fever;runny nose;sore throat;sweating,Influenza (Flu)
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+fatigue;runny nose;sneezing;sore throat,Common Cold
+nausea;sensitivity to light;severe headache,Migraine
+mild fever;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+confusion;dark urine;dizziness;fatigue;painful swallowing,Dehydration
+abdominal pain;fatigue;headache;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+nausea;sensitivity to light;severe headache,Migraine
+cough;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+chest discomfort;feeling of dread;shortness of breath;sweating,Anxiety / Panic Attack
+cloudy urine;facial pain;headache;nasal congestion,Sinusitis
+abdominal pain;nausea,Food Poisoning
+brittle nails;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+facial pain;headache;nasal congestion;reduced sense of smell,Sinusitis
+acid regurgitation;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+dizziness;feeling of dread;sweating;trembling,Anxiety / Panic Attack
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+headache;runny nose;sore throat,Common Cold
+headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+fatigue;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+abdominal pain;diarrhea;fatigue;loss of appetite;nausea;vomiting,Food Poisoning
+cloudy urine;frequent urination;lower abdominal pain;nasal congestion,Urinary Tract Infection
+dry cough;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+dark urine;dizziness;dry mouth;headache;reduced urination,Dehydration
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;painful swallowing,Gastroesophageal Reflux (GERD)
+body aches;chills;cough;fatigue;headache;runny nose;sore throat,Influenza (Flu)
+abdominal pain;diarrhea;fatigue;nausea,Food Poisoning
+brittle nails;fever;loss of appetite;painful swallowing;severe sore throat,Strep Throat
+diarrhea;headache;nausea;weakness,Food Poisoning
+cold hands and feet;dizziness;headache;pale skin;shortness of breath,Iron-Deficiency Anemia
+fever;loss of taste or smell;nausea,COVID-19
+nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting;weakness,Migraine
+diarrhea;dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+nasal congestion;runny nose;sore throat;trembling;watery eyes,Common Cold
+fever;headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+body aches;chills;cough;loss of appetite;runny nose;sweating,Influenza (Flu)
+body aches;diarrhea;dry cough;fatigue;fever;shortness of breath,COVID-19
+pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+cold hands and feet;fatigue;pale skin;rapid heartbeat;severe headache;weakness,Iron-Deficiency Anemia
+fatigue;mild fever;nasal congestion;sneezing,Common Cold
+chest discomfort;feeling of dread;nausea;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+itchy eyes;nasal congestion;red spots on palate;sneezing;watery eyes,Seasonal Allergies
+abdominal pain;chills;mild fever;nausea,Food Poisoning
+abdominal pain;mild fever;nausea,Food Poisoning
+chills;fever;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+acid regurgitation;confusion;heartburn;nausea,Gastroesophageal Reflux (GERD)
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+burning urination;fatigue;lower abdominal pain,Urinary Tract Infection
+cough;facial pain;fatigue;headache;thick nasal discharge,Sinusitis
+chest discomfort;fatigue;mucus production;wheezing,Bronchitis
+loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+dry cough;fatigue;fever;loss of taste or smell;mucus production;shortness of breath,COVID-19
+abdominal pain;chills;diarrhea;mild fever;nausea;vomiting,Food Poisoning
+cough;facial pain;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+confusion;dry mouth;fatigue;reduced urination;thirst,Dehydration
+acid regurgitation;difficulty swallowing;heartburn;mucus production;nausea,Gastroesophageal Reflux (GERD)
+nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+acid regurgitation;chest discomfort;chronic cough;heartburn;itchy throat,Gastroesophageal Reflux (GERD)
+body aches;dry cough;loss of taste or smell,COVID-19
+itchy eyes;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+acid regurgitation;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+diarrhea;dry cough;fatigue;fever;loss of taste or smell,COVID-19
+fever;painful swallowing;swollen lymph nodes,Strep Throat
+blurred vision;dizziness;fatigue;nausea;severe headache,Migraine
+dizziness;fatigue;headache;weakness,Iron-Deficiency Anemia
+cold hands and feet;dizziness;fatigue;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+fatigue;headache;nasal congestion;sneezing;sore throat,Common Cold
+dry mouth;fatigue;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+dark urine;dry mouth;reduced urination;thirst,Dehydration
+diarrhea;dry cough;fatigue;fever;loss of taste or smell,COVID-19
+feeling of dread;shortness of breath;sweating,Anxiety / Panic Attack
+chest discomfort;rapid heartbeat;shortness of breath;sweating;trembling;weakness,Anxiety / Panic Attack
+nasal congestion;runny nose;watery eyes,Seasonal Allergies
+facial pain;nasal congestion,Sinusitis
+brittle nails;cold hands and feet;fatigue;pale skin,Iron-Deficiency Anemia
+chills;fever;headache;red spots on palate;reduced urination;severe sore throat,Strep Throat
+body aches;chills;cough;fatigue;high fever;runny nose;sore throat,Influenza (Flu)
+fatigue;fever;loss of taste or smell,COVID-19
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat;weakness,Iron-Deficiency Anemia
+fatigue;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+chills;fever;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+nasal congestion;runny nose;watery eyes,Seasonal Allergies
+chest discomfort;chills;fatigue;mucus production,Bronchitis
+dizziness;dry mouth;fatigue;headache;reduced urination,Dehydration
+acid regurgitation;chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+cough;fatigue;headache;mild fever;nasal congestion;watery eyes,Sinusitis
+facial pain;fatigue;headache;mild fever;nasal congestion,Sinusitis
+mild fever;runny nose;sneezing;sore throat,Common Cold
+nausea;numbness or tingling;rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+fever;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+headache;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+blurred vision;body aches;chills;cough;high fever;runny nose,Influenza (Flu)
+feeling of dread;heartburn;nausea;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+fatigue;headache;nasal congestion;reduced sense of smell,Sinusitis
+fatigue;sensitivity to light;severe headache,Migraine
+cough;mild fever;nasal congestion;sneezing;sore throat;thick nasal discharge,Common Cold
+cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+chills;loss of appetite;painful swallowing;severe sore throat,Strep Throat
+fever;loss of appetite;painful swallowing;severe sore throat;sneezing;swollen lymph nodes,Strep Throat
+abdominal pain;chills;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+cough;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+abdominal pain;chills;fatigue;feeling of dread;headache;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+confusion;dark urine;dizziness;dry mouth,Dehydration
+acid regurgitation;chest discomfort;heartburn;trembling,Gastroesophageal Reflux (GERD)
+nausea;sensitivity to light;severe headache,Migraine
+body aches;diarrhea;dry cough;fatigue;fever,COVID-19
+headache;runny nose;sneezing;sore throat;watery eyes,Common Cold
+abdominal pain;chills;fatigue;mild fever;vomiting,Food Poisoning
+dizziness;numbness or tingling;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+cough;facial pain;fatigue;nasal congestion;reduced sense of smell;tooth pain,Sinusitis
+chills;fever;loss of appetite;severe sore throat;thirst,Strep Throat
+acid regurgitation;chest discomfort;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+facial pain;fatigue;headache;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+loss of appetite;nausea;vomiting,Food Poisoning
+cough;facial pain;headache;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;sore throat,Gastroesophageal Reflux (GERD)
+blurred vision;dizziness;nausea;sensitivity to light,Migraine
+fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+chest discomfort;chronic cough;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+chills;fever;headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+dry mouth;reduced urination;severe sore throat;thirst,Dehydration
+chills;cloudy urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+abdominal pain;chills;diarrhea;fatigue;headache;nausea,Food Poisoning
+fatigue;headache;nasal congestion;reduced sense of smell;tooth pain,Sinusitis
+fatigue;itchy throat;nasal congestion;runny nose;sneezing,Seasonal Allergies
+back pain;body aches;headache;high fever;runny nose,Influenza (Flu)
+chest discomfort;fatigue;mucus production;persistent cough;sore throat,Bronchitis
+blurred vision;nausea;severe headache,Migraine
+headache;thick nasal discharge;tooth pain,Sinusitis
+fever;painful swallowing;red spots on palate,Strep Throat
+dark urine;dizziness;dry mouth;reduced urination;thirst,Dehydration
+back pain;blood in urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+chest discomfort;fatigue;sore throat;wheezing,Bronchitis
+fatigue;persistent cough;shortness of breath,Bronchitis
+fatigue;nausea;sensitivity to light;severe headache,Migraine
+cough;fatigue;headache;mild fever;reduced sense of smell;thick nasal discharge,Sinusitis
+back pain;blood in urine;burning urination;frequent urination;lower abdominal pain,Urinary Tract Infection
+cough;fatigue;itchy eyes;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;nasal congestion;rapid heartbeat;shortness of breath;sweating,Anxiety / Panic Attack
+blurred vision;chills;nausea;sensitivity to light;severe headache;vomiting,Migraine
+chills;high fever;sore throat,Influenza (Flu)
+abdominal pain;diarrhea;loss of appetite;nausea;vomiting,Food Poisoning
+chest discomfort;fatigue;mucus production;persistent cough;sore throat,Bronchitis
+fever;painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+headache;nasal congestion,Sinusitis
+chest discomfort;fatigue;persistent cough,Bronchitis
+abdominal pain;chills;diarrhea;loss of appetite;sore throat,Food Poisoning
+chills;fever;headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+cough;facial pain;headache;nasal congestion,Sinusitis
+fatigue;mild fever;persistent cough;runny nose;shortness of breath,Bronchitis
+fatigue;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+dizziness;fatigue;nausea;sensitivity to light;severe headache,Migraine
+brittle nails;cold hands and feet;fatigue;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;chills;cough;fever;high fever;runny nose;sweating,Influenza (Flu)
+chills;cough;fatigue;high fever;runny nose,Influenza (Flu)
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+dizziness;nausea;sensitivity to light;severe headache,Migraine
+cough;fatigue;itchy eyes;itchy throat;sneezing;watery eyes,Seasonal Allergies
+shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+chest discomfort;cough;fatigue;itchy eyes;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+cold hands and feet;fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+abdominal pain;diarrhea;headache;loss of appetite;mild fever;nausea,Food Poisoning
+cough;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+back pain;burning urination;cloudy urine;frequent urination;lower abdominal pain;mucus production,Urinary Tract Infection
+chest discomfort;mild fever;persistent cough;shortness of breath;sore throat;wheezing,Bronchitis
+headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+abdominal pain;chills;diarrhea;mild fever;nausea;reduced urination;vomiting,Food Poisoning
+cough;runny nose;sore throat;watery eyes,Common Cold
+abdominal pain;chills;diarrhea;nausea;vomiting,Food Poisoning
+cough;facial pain;fatigue;headache;nasal congestion;pale skin;thick nasal discharge,Sinusitis
+body aches;fatigue;loss of taste or smell;shortness of breath;sore throat,COVID-19
+fatigue;persistent cough,Bronchitis
+cough;fatigue;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+dizziness;fatigue;nausea;severe headache,Migraine
+blurred vision;mild fever;runny nose;sore throat,Common Cold
+body aches;chills;cough;fatigue;high fever;loss of appetite;sweating,Influenza (Flu)
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+brittle nails;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+facial pain;nasal congestion,Sinusitis
+confusion;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+body aches;headache;runny nose;sneezing,Common Cold
+nausea;rapid heartbeat;sweating,Anxiety / Panic Attack
+fatigue;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;confusion;fatigue;mild fever;mucus production;wheezing,Bronchitis
+fever;headache;loss of appetite;painful swallowing;swollen lymph nodes,Strep Throat
+fatigue;itchy eyes;itchy throat;watery eyes,Seasonal Allergies
+brittle nails;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+fatigue;itchy eyes;sneezing,Seasonal Allergies
+body aches;chills;cough;fatigue;high fever;sweating,Influenza (Flu)
+chest discomfort;chills;fatigue;loss of appetite;mild fever;mucus production;shortness of breath;sore throat;wheezing,Bronchitis
+cough;itchy eyes;itchy throat;pale skin;runny nose,Seasonal Allergies
+back pain;burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chest discomfort;fatigue;mild fever;persistent cough;sneezing;wheezing,Bronchitis
+body aches;chills;cough;fatigue;high fever;sweating,Influenza (Flu)
+dry cough;fatigue;shortness of breath;watery eyes,COVID-19
+fatigue;nasal congestion;runny nose;sneezing,Seasonal Allergies
+fever;loss of taste or smell;trembling,COVID-19
+dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+chest discomfort;fatigue;mucus production;persistent cough;sore throat,Bronchitis
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+fatigue;mild fever;nasal congestion;sneezing;watery eyes,Common Cold
+blurred vision;dizziness;nausea;sensitivity to light;severe headache;vomiting,Migraine
+dry cough;headache;loss of taste or smell;reduced sense of smell,COVID-19
+body aches;dry cough;fatigue;mild fever,COVID-19
+chest discomfort;fatigue;reduced sense of smell,Bronchitis
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+cough;fatigue;nasal congestion;reduced urination;runny nose;sneezing;sore throat;watery eyes,Common Cold
+painful swallowing;runny nose;sore throat;watery eyes,Common Cold
+fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;chills;fatigue;headache;loss of appetite;sweating,Influenza (Flu)
+blurred vision;headache;nausea;sensitivity to light,Migraine
+abdominal pain;chills;headache;vomiting,Food Poisoning
+body aches;chills;cough;fatigue;headache;high fever,Influenza (Flu)
+nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+headache;thick nasal discharge,Sinusitis
+body aches;chills;cough;fatigue;high fever;sweating,Influenza (Flu)
+mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+blood in urine;burning urination;chills;frequent urination;mild fever,Urinary Tract Infection
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+facial pain;itchy eyes;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+brittle nails;cold hands and feet;dizziness;pale skin;shortness of breath,Iron-Deficiency Anemia
+brittle nails;diarrhea;headache;mild fever;nausea;vomiting,Food Poisoning
+chest discomfort;cough;fatigue;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+facial pain;headache;mild fever;tooth pain;vomiting,Sinusitis
+fever;red spots on palate;swollen lymph nodes,Strep Throat
+abdominal pain;chills;diarrhea;headache;mild fever;vomiting,Food Poisoning
+headache;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+fever;headache;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+brittle nails;chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+abdominal pain;chills;nausea;vomiting,Food Poisoning
+cough;frequent urination;headache;thick nasal discharge;tooth pain,Sinusitis
+fever;itchy throat;loss of appetite;severe sore throat,Strep Throat
+blurred vision;fatigue;nausea;reduced sense of smell;sensitivity to light;severe headache,Migraine
+feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+blood in urine;diarrhea;headache;vomiting,Food Poisoning
+cough;facial pain;headache;mild fever;sweating;thick nasal discharge,Sinusitis
+acid regurgitation;chest discomfort;chronic cough;heartburn;nausea;sore throat;swollen lymph nodes,Gastroesophageal Reflux (GERD)
+mild fever;nausea;vomiting,Food Poisoning
+fatigue;headache;mild fever;runny nose;sneezing;sore throat,Common Cold
+fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+feeling of dread;nausea;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+body aches;chills;cough;fatigue;high fever;sweating,Influenza (Flu)
+body aches;dry cough;fatigue;fever;loss of taste or smell;severe sore throat;shortness of breath;sore throat,COVID-19
+fatigue;headache;nasal congestion,Sinusitis
+abdominal pain;diarrhea;fatigue;mild fever;nausea;vomiting,Food Poisoning
+dry cough;fatigue;loss of taste or smell;sore throat,COVID-19
+chills;high fever;loss of appetite;sweating,Influenza (Flu)
+fatigue;fever;sensitivity to sound;shortness of breath,COVID-19
+dizziness;dry mouth;thirst,Dehydration
+chills;fatigue;mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+fatigue;itchy eyes;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+acid regurgitation;chest discomfort;cold hands and feet,Gastroesophageal Reflux (GERD)
+diarrhea;fever;loss of taste or smell;painful swallowing,COVID-19
+fatigue;persistent cough,Bronchitis
+feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+confusion;dark urine;dry mouth,Dehydration
+loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;nausea;sensitivity to light;sensitivity to sound,Migraine
+diarrhea;fatigue;headache;mild fever;nausea;vomiting,Food Poisoning
+rapid heartbeat;trembling;vomiting,Anxiety / Panic Attack
+fatigue;mild fever;mucus production;persistent cough,Bronchitis
+brittle nails;cold hands and feet;fatigue;headache;pale skin;shortness of breath,Iron-Deficiency Anemia
+burning urination;cloudy urine;lower abdominal pain;watery eyes,Urinary Tract Infection
+body aches;nausea;numbness or tingling;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+facial pain;headache;shortness of breath,Sinusitis
+dark urine;dizziness;dry mouth;thirst,Dehydration
+chills;cough;fatigue;high fever;runny nose;sweating,Influenza (Flu)
+chest discomfort;rapid heartbeat;trembling,Anxiety / Panic Attack
+dark urine;dizziness;thirst,Dehydration
+chills;headache;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+cough;nasal congestion;sneezing;sore throat,Common Cold
+chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+blurred vision;dry mouth;nausea;severe headache,Migraine
+chills;fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+body aches;diarrhea;fatigue;fever,COVID-19
+burning urination;cloudy urine;frequent urination,Urinary Tract Infection
+body aches;chills;cough;fatigue;headache;high fever;loss of appetite;sore throat,Influenza (Flu)
+fever;headache;loss of appetite;painful swallowing;red spots on palate,Strep Throat
+painful swallowing;red spots on palate;severe sore throat,Strep Throat
+blood in urine;fatigue;itchy eyes;nasal congestion;watery eyes,Seasonal Allergies
+diarrhea;fatigue;loss of appetite;vomiting,Food Poisoning
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;watery eyes,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;sore throat;watery eyes,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;cold hands and feet,Gastroesophageal Reflux (GERD)
+acid regurgitation;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+fatigue;fever,COVID-19
+chills;cough;fatigue;headache;sweating,Influenza (Flu)
+body aches;diarrhea;fever;loss of taste or smell;sore throat,COVID-19
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chronic cough;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+body aches;chills;cough;fatigue;high fever;loss of appetite,Influenza (Flu)
+chills;painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+chills;fatigue;mild fever;persistent cough;sore throat,Bronchitis
+back pain;burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+runny nose;sneezing;sore throat;watery eyes,Common Cold
+rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+body aches;chills;cough;fatigue;headache;high fever;loss of appetite,Influenza (Flu)
+abdominal pain;chills;fatigue;headache;nausea,Food Poisoning
+abdominal pain;body aches;chills;cough;fatigue;high fever,Influenza (Flu)
+dizziness;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+fatigue;itchy throat;runny nose;sneezing,Seasonal Allergies
+cough;dizziness;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+acid regurgitation;chronic cough;heartburn;nausea,Gastroesophageal Reflux (GERD)
+brittle nails;fever;painful swallowing;red spots on palate;swollen lymph nodes,Strep Throat
+body aches;cough;fatigue;sweating,Influenza (Flu)
+fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+confusion;dark urine;reduced urination;thirst,Dehydration
+blood in urine;burning urination;fatigue;lower abdominal pain;nasal congestion,Urinary Tract Infection
+headache;loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+chills;mild fever;mucus production;persistent cough;sore throat;wheezing,Bronchitis
+back pain;burning urination;cloudy urine;lower abdominal pain,Urinary Tract Infection
+blood in urine;confusion;dry mouth;headache;thirst,Dehydration
+dry cough;fever,COVID-19
+fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes;thirst,Strep Throat
+nasal congestion;runny nose,Common Cold
+body aches;chills;cough;headache;high fever;sweating,Influenza (Flu)
+chest discomfort;dizziness;numbness or tingling;rapid heartbeat;shortness of breath;sweating,Anxiety / Panic Attack
+dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath;sore throat,COVID-19
+back pain;blood in urine;burning urination;fatigue;lower abdominal pain;mild fever,Urinary Tract Infection
+blurred vision;sensitivity to light;severe headache,Migraine
+itchy eyes;itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+dizziness;fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+abdominal pain;diarrhea;vomiting,Food Poisoning
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+body aches;high fever;loss of appetite;sweating,Influenza (Flu)
+body aches;chills;headache,Influenza (Flu)
+acid regurgitation;heartburn;nausea,Gastroesophageal Reflux (GERD)
+dizziness;pale skin;shortness of breath,Iron-Deficiency Anemia
+mucus production;nausea;sensitivity to light;severe headache,Migraine
+blurred vision;chronic cough;dizziness;fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+back pain;burning urination;lower abdominal pain,Urinary Tract Infection
+cough;facial pain;headache;nasal congestion;tooth pain,Sinusitis
+dizziness;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+cough;nasal congestion;runny nose;sneezing,Seasonal Allergies
+acid regurgitation;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+feeling of dread;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+dizziness;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+chills;fever;painful swallowing;severe sore throat,Strep Throat
+chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+facial pain;fatigue;headache;nasal congestion;thick nasal discharge,Sinusitis
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+chest discomfort;chills;fatigue;mucus production;persistent cough;sore throat;wheezing,Bronchitis
+fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+body aches;diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell,COVID-19
+abdominal pain;diarrhea;fatigue;mild fever;nausea;vomiting,Food Poisoning
+acid regurgitation;chest discomfort;chronic cough;heartburn;nausea,Gastroesophageal Reflux (GERD)
+body aches;chills;cough;fatigue;headache;high fever;runny nose,Influenza (Flu)
+mild fever;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+chronic cough;diarrhea;headache;loss of appetite;nausea,Food Poisoning
+back pain;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+chest discomfort;chronic cough;difficulty swallowing;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+fever;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+cold hands and feet;dizziness;fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;cough;fatigue;sore throat,Influenza (Flu)
+fever;painful swallowing;sensitivity to light;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;mucus production,Bronchitis
+dizziness;dry mouth;thirst,Dehydration
+cough;fatigue;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+cold hands and feet;fatigue;high fever;runny nose;sweating,Influenza (Flu)
+fever;loss of appetite;severe sore throat;swollen lymph nodes,Strep Throat
+nausea;sensitivity to light;sensitivity to sound;severe headache;severe sore throat,Migraine
+fatigue;rapid heartbeat;weakness,Iron-Deficiency Anemia
+cough;mild fever;runny nose;sore throat,Common Cold
+cough;fatigue;headache;nasal congestion;runny nose;sneezing;watery eyes,Common Cold
+dark urine;dizziness;headache;reduced urination,Dehydration
+confusion;dizziness;dry mouth,Dehydration
+blood in urine;cough;facial pain;headache;mild fever;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+diarrhea;fatigue;headache;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+cold hands and feet;fatigue;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;reduced urination,Gastroesophageal Reflux (GERD)
+cough;facial pain;headache;mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+dizziness;feeling of dread;nausea;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+acid regurgitation;chest discomfort;heartburn;nausea;sweating,Gastroesophageal Reflux (GERD)
+cough;high fever;loss of appetite;painful swallowing,Influenza (Flu)
+cold hands and feet;fatigue;shortness of breath;weakness,Iron-Deficiency Anemia
+back pain;confusion;dark urine;dizziness;dry mouth;reduced urination;thirst,Dehydration
+fatigue;headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+confusion;dizziness;dry mouth;fatigue;reduced urination;runny nose;thirst,Dehydration
+body aches;dry cough;fever;headache;loss of taste or smell;sore throat,COVID-19
+chest discomfort;feeling of dread;nausea;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+headache;mild fever;sneezing;sore throat,Common Cold
+abdominal pain;chills;diarrhea;mild fever;nausea;vomiting,Food Poisoning
+cough;fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+acid regurgitation;chest discomfort;heartburn;nausea,Gastroesophageal Reflux (GERD)
+chest discomfort;chills;diarrhea;fatigue;sore throat,Bronchitis
+chills;mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+body aches;chills;fatigue;high fever;shortness of breath;sore throat,Influenza (Flu)
+chills;fatigue;runny nose;sweating,Influenza (Flu)
+numbness or tingling;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+dry cough;itchy eyes;sneezing,Seasonal Allergies
+fatigue;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+abdominal pain;diarrhea;headache;nausea;vomiting,Food Poisoning
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+fatigue;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+cough;reduced urination;runny nose;sneezing;sore throat;watery eyes,Common Cold
+abdominal pain;fatigue;mild fever;nausea,Food Poisoning
+chest discomfort;fatigue;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+cough;fatigue;high fever;sore throat,Influenza (Flu)
+dizziness;dry mouth;fatigue;persistent cough;thirst,Dehydration
+cough;itchy eyes;sneezing;vomiting;watery eyes,Seasonal Allergies
+diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath;sore throat,COVID-19
+chest discomfort;fatigue;persistent cough;shortness of breath;sore throat,Bronchitis
+dizziness;fatigue;fever;headache;shortness of breath;weakness,Iron-Deficiency Anemia
+fatigue;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+facial pain;headache;nasal congestion;reduced sense of smell,Sinusitis
+chest discomfort;diarrhea;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+diarrhea;dry cough;fatigue;fever;loss of taste or smell;weakness,COVID-19
+blurred vision;headache;sensitivity to light;severe headache,Migraine
+abdominal pain;diarrhea;mild fever;nausea,Food Poisoning
+dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath;sore throat,COVID-19
+chills;headache;high fever;loss of appetite,Influenza (Flu)
+body aches;diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+nasal congestion;reduced urination;runny nose;sneezing;sore throat,Common Cold
+body aches;chills;cough;fatigue;high fever;loss of appetite;sore throat,Influenza (Flu)
+body aches;cough;high fever;sweating,Influenza (Flu)
+blurred vision;nausea;sensitivity to light;severe headache,Migraine
+brittle nails;dizziness;fatigue;headache;shortness of breath;weakness,Iron-Deficiency Anemia
+cold hands and feet;difficulty swallowing;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+dizziness;thirst;trembling,Dehydration
+fatigue;headache;mild fever;nasal congestion,Sinusitis
+abdominal pain;vomiting,Food Poisoning
+fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+back pain;blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain;wheezing,Urinary Tract Infection
+chills;diarrhea;loss of appetite;mild fever;nausea;vomiting,Food Poisoning
+cough;facial pain;fatigue;headache;nasal congestion,Sinusitis
+cold hands and feet;fatigue;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+blood in urine;confusion;frequent urination;lower abdominal pain,Urinary Tract Infection
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+fatigue;mild fever;nasal congestion;sneezing;sore throat;watery eyes,Common Cold
+chest discomfort;fatigue;mild fever;mucus production;sore throat;wheezing,Bronchitis
+dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath;sore throat,COVID-19
+acid regurgitation;chills;painful swallowing;swollen lymph nodes,Strep Throat
+fever;painful swallowing;sensitivity to light;severe sore throat;swollen lymph nodes,Strep Throat
+blurred vision;cough;fatigue;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+acid regurgitation;chest discomfort;difficulty swallowing;facial pain;nausea,Gastroesophageal Reflux (GERD)
+chest discomfort;chills;fatigue;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+dizziness;sensitivity to light;sensitivity to sound;severe headache,Migraine
+fatigue;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+dizziness;nausea;sensitivity to light,Migraine
+itchy eyes;itchy throat;runny nose;watery eyes,Seasonal Allergies
+diarrhea;fatigue;headache;mild fever;nausea;vomiting,Food Poisoning
+chest discomfort;chills;mild fever;mucus production;persistent cough;wheezing,Bronchitis
+runny nose;sneezing;sore throat;watery eyes,Common Cold
+brittle nails;cold hands and feet;cough;pale skin;shortness of breath,Iron-Deficiency Anemia
+lower abdominal pain;severe sore throat;swollen lymph nodes,Strep Throat
+dry cough;fatigue;fever;headache;loss of taste or smell,COVID-19
+dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;swollen lymph nodes;weakness,Iron-Deficiency Anemia
+dizziness;dry mouth;fatigue;headache;thirst,Dehydration
+chest discomfort;shortness of breath;sweating,Anxiety / Panic Attack
+blood in urine;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+body aches;diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+facial pain;headache;reduced sense of smell;tooth pain;vomiting,Sinusitis
+headache;painful swallowing;swollen lymph nodes,Strep Throat
+acid regurgitation;chest discomfort;difficulty swallowing;nausea,Gastroesophageal Reflux (GERD)
+chest discomfort;chills;fatigue;mild fever;persistent cough;sore throat;wheezing,Bronchitis
+fatigue;mucus production;persistent cough,Bronchitis
+brittle nails;cold hands and feet;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;chills;cough;high fever;sore throat,Influenza (Flu)
+dizziness;fatigue;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+confusion;dizziness;dry mouth;fatigue;rapid heartbeat;thirst,Dehydration
+acid regurgitation;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+itchy eyes;runny nose;severe sore throat;watery eyes,Seasonal Allergies
+fatigue;itchy eyes;runny nose;watery eyes,Seasonal Allergies
+chest discomfort;fatigue;mucus production;shortness of breath,Bronchitis
+fatigue;persistent cough;sore throat,Bronchitis
+abdominal pain;chills;diarrhea;headache;loss of appetite;nausea;vomiting,Food Poisoning
+chest discomfort;nausea;numbness or tingling;painful swallowing;rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+body aches;fever;headache;loss of taste or smell,COVID-19
+mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+dizziness;feeling of dread;nausea;numbness or tingling;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+cough;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+blurred vision;dizziness;nausea;sensitivity to light;severe headache,Migraine
+dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath;sore throat,COVID-19
+fatigue;loss of appetite;nausea;sensitivity to light;severe headache,Migraine
+confusion;dark urine;dizziness;dry mouth;headache;thirst;tooth pain,Dehydration
+facial pain;fatigue;feeling of dread;headache;thick nasal discharge;tooth pain,Sinusitis
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+itchy throat;runny nose;sneezing;watery eyes,Seasonal Allergies
+abdominal pain;chills;diarrhea;dry cough;mild fever;vomiting,Food Poisoning
+chest discomfort;feeling of dread;nausea;rapid heartbeat;sensitivity to light;sweating,Anxiety / Panic Attack
+facial pain;headache;reduced sense of smell;thick nasal discharge,Sinusitis
+dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+nausea;numbness or tingling;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+body aches;diarrhea;dry cough;fatigue;fever;headache;shortness of breath;sore throat,COVID-19
+body aches;chills;cough;fatigue;high fever;loss of appetite;sweating,Influenza (Flu)
+confusion;dark urine;dry mouth;thirst,Dehydration
+fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+abdominal pain;diarrhea;fever,Food Poisoning
+brittle nails;cold hands and feet;fatigue;weakness,Iron-Deficiency Anemia
+cough;facial pain;headache;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+confusion;dark urine;dizziness;reduced urination,Dehydration
+chest discomfort;pale skin;persistent cough;shortness of breath,Bronchitis
+dark urine;dizziness;dry mouth;thirst,Dehydration
+feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+sensitivity to light;severe headache;vomiting,Migraine
+body aches;diarrhea;dry cough;loss of taste or smell;sore throat,COVID-19
+dark urine;dizziness;dry mouth;headache;thirst,Dehydration
+itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+blurred vision;dizziness;fatigue;nausea;sensitivity to light;vomiting,Migraine
+dark urine;dizziness;dry mouth;persistent cough;thirst,Dehydration
+body aches;chills;cough;fatigue;headache;high fever;runny nose;sweating,Influenza (Flu)
+cold hands and feet;cough;fatigue;high fever;loss of appetite;sweating,Influenza (Flu)
+dizziness;fatigue;nausea;sensitivity to light;vomiting,Migraine
+painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+nausea;sensitivity to sound;severe headache;sneezing,Migraine
+dark urine;dry mouth;headache,Dehydration
+dizziness;fatigue;headache;pale skin;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+body aches;chills;cough;fatigue,Influenza (Flu)
+feeling of dread;numbness or tingling;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+fatigue;pale skin;weakness,Iron-Deficiency Anemia
+fatigue;nasal congestion;sore throat,Common Cold
+dizziness;nausea;sensitivity to light;severe headache;vomiting,Migraine
+body aches;dry cough;fatigue;shortness of breath;sore throat,COVID-19
+acid regurgitation;chest discomfort;sore throat,Gastroesophageal Reflux (GERD)
+cough;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+burning urination;cold hands and feet;frequent urination;lower abdominal pain,Urinary Tract Infection
+feeling of dread;numbness or tingling;rapid heartbeat;trembling,Anxiety / Panic Attack
+dizziness;pale skin;rapid heartbeat;shortness of breath,Iron-Deficiency Anemia
+cough;fatigue;headache;high fever;loss of appetite;sweating,Influenza (Flu)
+chills;fever;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+fever;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;frequent urination;sensitivity to light;sensitivity to sound;severe headache,Migraine
+acid regurgitation;heartburn;nausea,Gastroesophageal Reflux (GERD)
+facial pain;nasal congestion;thick nasal discharge,Sinusitis
+cough;itchy eyes;itchy throat;nasal congestion;runny nose;sneezing,Seasonal Allergies
+abdominal pain;fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+back pain;burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+abdominal pain;chills;diarrhea;fatigue;loss of appetite;mild fever;nausea,Food Poisoning
+headache;loss of appetite;red spots on palate;sensitivity to sound;severe sore throat;swollen lymph nodes,Strep Throat
+chest discomfort;difficulty swallowing;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+body aches;chills;fatigue;runny nose;sore throat;sweating,Influenza (Flu)
+chronic cough;itchy eyes;itchy throat;watery eyes,Seasonal Allergies
+cough;high fever;runny nose,Influenza (Flu)
+dry cough;fatigue;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+chills;diarrhea;nausea;vomiting,Food Poisoning
+facial pain;fatigue;nasal congestion,Sinusitis
+chest discomfort;chills;fatigue;mucus production;persistent cough,Bronchitis
+blurred vision;dizziness;nausea;severe headache,Migraine
+chills;diarrhea;mild fever;nausea,Food Poisoning
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+chest discomfort;fatigue;mucus production;persistent cough,Bronchitis
+diarrhea;headache;mild fever;nausea,Food Poisoning
+chills;diarrhea;fatigue;nausea,Food Poisoning
+fever;headache;red spots on palate;swollen lymph nodes,Strep Throat
+headache;runny nose;sneezing,Common Cold
+chills;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+abdominal pain;chills;diarrhea,Food Poisoning
+dry cough;fatigue;fever;headache;loss of taste or smell,COVID-19
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+chills;fever;headache;painful swallowing;sensitivity to light;severe sore throat,Strep Throat
+dizziness;dry mouth;headache;thirst,Dehydration
+cough;fatigue;high fever;sore throat;sweating,Influenza (Flu)
+chest discomfort;cold hands and feet;fatigue;mild fever;mucus production;persistent cough,Bronchitis
+facial pain;fatigue;headache;mild fever;thick nasal discharge,Sinusitis
+body aches;chills;cough;diarrhea;fatigue;high fever;sweating,Influenza (Flu)
+facial pain;fatigue;headache;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+dry cough;fever;headache;loss of taste or smell,COVID-19
+body aches;fatigue;loss of taste or smell,COVID-19
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+diarrhea;headache;nausea;vomiting,Food Poisoning
+headache;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+body aches;chills;cough;fatigue;high fever;loss of appetite;runny nose,Influenza (Flu)
+diarrhea;fatigue;headache;vomiting,Food Poisoning
+back pain;blood in urine;burning urination;fatigue;frequent urination,Urinary Tract Infection
+fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+cough;fatigue;itchy eyes;nasal congestion;runny nose,Seasonal Allergies
+fatigue;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+body aches;diarrhea;dry cough;fatigue;fever;headache;loss of taste or smell;sore throat,COVID-19
+dark urine;dry mouth;fatigue;thirst,Dehydration
+headache;painful swallowing;severe sore throat;swollen lymph nodes;tooth pain,Strep Throat
+blurred vision;fatigue;nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+chest discomfort;fatigue;mild fever;mucus production;persistent cough;sneezing;sore throat,Bronchitis
+body aches;diarrhea;dry cough;fatigue;fever,COVID-19
+acid regurgitation;chest discomfort;chronic cough;heartburn,Gastroesophageal Reflux (GERD)
+facial pain;headache;mild fever;thick nasal discharge,Sinusitis
+headache;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+chills;fatigue;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+chills;fever;loss of appetite;rapid heartbeat;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;fatigue;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+mild fever;runny nose;sore throat;watery eyes,Common Cold
+fatigue;itchy eyes;nasal congestion;runny nose;sneezing,Seasonal Allergies
+brittle nails;cold hands and feet;pale skin;shortness of breath,Iron-Deficiency Anemia
+body aches;chills;cough;fatigue;high fever,Influenza (Flu)
+chest discomfort;chronic cough;heartburn;itchy eyes,Gastroesophageal Reflux (GERD)
+chest discomfort;feeling of dread;nausea;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+cough;nasal congestion;runny nose;sneezing,Common Cold
+dizziness;dry mouth;fatigue;thirst,Dehydration
+abdominal pain;vomiting,Food Poisoning
+fatigue;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+confusion;dark urine;dizziness;dry mouth;fatigue,Dehydration
+chest discomfort;feeling of dread;nausea;numbness or tingling;rapid heartbeat;sneezing;trembling,Anxiety / Panic Attack
+abdominal pain;diarrhea;fatigue;nausea;vomiting,Food Poisoning
+chills;fever;painful swallowing;red spots on palate,Strep Throat
+body aches;cough;fatigue;high fever;loss of appetite,Influenza (Flu)
+diarrhea;dry cough;fever,COVID-19
+confusion;dark urine;dizziness;headache;thirst,Dehydration
+fatigue;nausea;reduced urination;sensitivity to sound;severe headache,Migraine
+cold hands and feet;fatigue;headache;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+blurred vision;fatigue;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+abdominal pain;fatigue;mild fever;nausea;vomiting,Food Poisoning
+blurred vision;nausea;sensitivity to light,Migraine
+cough;frequent urination;runny nose;sneezing,Seasonal Allergies
+cough;fatigue;headache;mild fever;nasal congestion;painful swallowing;thick nasal discharge;tooth pain,Sinusitis
+chest discomfort;cloudy urine;fatigue;mucus production,Bronchitis
+back pain;dizziness;feeling of dread;nausea;numbness or tingling;shortness of breath;sweating,Anxiety / Panic Attack
+confusion;dark urine;dizziness;dry mouth;fatigue,Dehydration
+cough;itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;chills;dizziness;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+facial pain;nasal congestion;runny nose;thick nasal discharge,Sinusitis
+abdominal pain;chills;diarrhea;fatigue;headache;loss of appetite,Food Poisoning
+abdominal pain;chills;diarrhea;nausea;vomiting,Food Poisoning
+cough;headache;thick nasal discharge;tooth pain,Sinusitis
+chills;fever;headache;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+cough;mild fever;nausea;runny nose;sore throat,Common Cold
+abdominal pain;diarrhea;headache;loss of appetite;runny nose;vomiting,Food Poisoning
+chest discomfort;chills;fatigue;persistent cough;shortness of breath,Bronchitis
+burning urination;fatigue;frequent urination;lower abdominal pain;mild fever;weakness,Urinary Tract Infection
+sweating;trembling,Anxiety / Panic Attack
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+numbness or tingling;persistent cough;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+chills;cough;fatigue;high fever;runny nose;sweating;vomiting,Influenza (Flu)
+brittle nails;fatigue;headache;high fever;pale skin;rapid heartbeat;weakness,Iron-Deficiency Anemia
+blurred vision;dizziness;nausea;sensitivity to light;severe headache;vomiting,Migraine
+fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+diarrhea;fatigue;nausea;severe headache;vomiting,Food Poisoning
+acid regurgitation;chest discomfort;heartburn;mild fever;nausea,Gastroesophageal Reflux (GERD)
+headache;nasal congestion;thick nasal discharge,Sinusitis
+burning urination;fatigue;frequent urination;mild fever,Urinary Tract Infection
+fatigue;high fever;loss of appetite;runny nose,Influenza (Flu)
+body aches;dry cough;fatigue;fever;sore throat,COVID-19
+fatigue;headache;loss of taste or smell,COVID-19
+facial pain;headache;mild fever;nasal congestion;reduced sense of smell;thick nasal discharge,Sinusitis
+chest discomfort;nausea;rapid heartbeat;shortness of breath;sore throat,Anxiety / Panic Attack
+chest discomfort;chills;mucus production,Bronchitis
+body aches;chills;cough;fatigue;headache;high fever,Influenza (Flu)
+fatigue;headache;nasal congestion;sneezing;sore throat,Common Cold
+body aches;chills;fatigue;high fever,Influenza (Flu)
+fever;loss of appetite;numbness or tingling;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+body aches;chills;high fever;sore throat;sweating,Influenza (Flu)
+blood in urine;burning urination;lower abdominal pain,Urinary Tract Infection
+brittle nails;cold hands and feet;fatigue;shortness of breath;weakness,Iron-Deficiency Anemia
+burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+fatigue;high fever;sore throat,Influenza (Flu)
+cold hands and feet;fatigue;headache;shortness of breath;weakness,Iron-Deficiency Anemia
+dizziness;fatigue;headache;nasal congestion;runny nose;sore throat,Common Cold
+chills;fatigue;headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+fatigue;mild fever;nausea;vomiting,Food Poisoning
+abdominal pain;mild fever;nausea,Food Poisoning
+itchy eyes;nasal congestion;runny nose;thick nasal discharge;watery eyes,Seasonal Allergies
+cough;fatigue;headache;runny nose;sneezing;sore throat,Common Cold
+brittle nails;cold hands and feet;fatigue;headache;pale skin;rapid heartbeat,Iron-Deficiency Anemia
+body aches;dry cough;fatigue;fever;shortness of breath;sore throat,COVID-19
+acid regurgitation;difficulty swallowing;heartburn;nausea,Gastroesophageal Reflux (GERD)
+fever;headache;swollen lymph nodes,Strep Throat
+cough;nasal congestion;runny nose;watery eyes,Common Cold
+fatigue;headache;nasal congestion;sneezing;sore throat,Common Cold
+rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+body aches;chills;cough;fatigue;high fever;runny nose,Influenza (Flu)
+abdominal pain;fatigue;headache;nausea,Food Poisoning
+feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+dizziness;fatigue;headache;pale skin;thick nasal discharge;weakness,Iron-Deficiency Anemia
+chest discomfort;chills;fatigue;mucus production;shortness of breath;wheezing,Bronchitis
+fatigue;feeling of dread;nasal congestion;runny nose;sneezing,Seasonal Allergies
+fatigue;headache;runny nose;sneezing,Common Cold
+back pain;burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+nausea;sensitivity to light;sensitivity to sound;thick nasal discharge;vomiting,Migraine
+nausea;sensitivity to light;sensitivity to sound,Migraine
+chest discomfort;facial pain;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+facial pain;headache;tooth pain,Sinusitis
+body aches;dry cough;fatigue;fever;loss of taste or smell;runny nose;shortness of breath;sore throat,COVID-19
+chest discomfort;difficulty swallowing;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+fatigue;nasal congestion;runny nose;sneezing;watery eyes,Common Cold
+abdominal pain;diarrhea;fatigue;mild fever;nausea;vomiting,Food Poisoning
+chest discomfort;chills;fatigue;mild fever;mucus production;persistent cough;shortness of breath,Bronchitis
+body aches;chills;cough;fatigue;feeling of dread;headache;high fever;loss of appetite,Influenza (Flu)
+back pain;frequent urination;lower abdominal pain;mild fever;red spots on palate,Urinary Tract Infection
+chills;high fever;loss of appetite;runny nose;sweating,Influenza (Flu)
+blurred vision;fatigue;sensitivity to light;sensitivity to sound;severe headache,Migraine
+chest discomfort;mucus production;persistent cough;sore throat,Bronchitis
+burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+burning urination;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+facial pain;headache,Sinusitis
+body aches;chills;fatigue;high fever;sore throat,Influenza (Flu)
+acid regurgitation;chest discomfort;chronic cough;difficulty swallowing;heartburn;severe sore throat;sore throat,Gastroesophageal Reflux (GERD)
+body aches;dry cough;fatigue,COVID-19
+chills;cough;headache;nausea;sweating,Influenza (Flu)
+blurred vision;fatigue;nausea;sensitivity to light,Migraine
+headache;mild fever;nasal congestion;persistent cough;runny nose;sneezing;sore throat;watery eyes,Common Cold
+fatigue;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+dizziness;fever;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;nausea;sensitivity to light;vomiting,Migraine
+nausea;numbness or tingling;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+body aches;dry cough;fatigue;loss of taste or smell;sore throat,COVID-19
+nausea;sensitivity to light;vomiting,Migraine
+abdominal pain;diarrhea;fatigue;nausea;vomiting,Food Poisoning
+dry cough;fatigue;headache;shortness of breath,COVID-19
+dizziness;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+nausea;sensitivity to light;severe headache,Migraine
+nausea;numbness or tingling;rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+cough;facial pain;fatigue;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+sneezing;watery eyes,Seasonal Allergies
+fever;painful swallowing;severe sore throat;shortness of breath;swollen lymph nodes,Strep Throat
+body aches;cough;headache;high fever;sweating,Influenza (Flu)
+dizziness;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+dizziness;nausea;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+cough;itchy eyes;itchy throat;sneezing;watery eyes,Seasonal Allergies
+headache;loss of appetite;painful swallowing;severe sore throat,Strep Throat
+cough;mild fever;runny nose;sore throat;watery eyes,Common Cold
+rapid heartbeat;sweating,Anxiety / Panic Attack
+chills;fever;loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+burning urination;facial pain;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+fatigue;runny nose;sneezing,Common Cold
+chills;headache;high fever;sweating,Influenza (Flu)
+abdominal pain;diarrhea;difficulty swallowing;fatigue;vomiting,Food Poisoning
+chest discomfort;dizziness;rapid heartbeat;trembling,Anxiety / Panic Attack
+dry cough;fatigue;fever;sore throat,COVID-19
+brittle nails;headache;mild fever;nasal congestion;runny nose;sore throat;watery eyes,Common Cold
+itchy throat;nasal congestion;runny nose;sneezing,Seasonal Allergies
+facial pain;fatigue;headache;mild fever;nasal congestion;thick nasal discharge,Sinusitis
+chest discomfort;nausea;rapid heartbeat;shortness of breath;trembling,Anxiety / Panic Attack
+acid regurgitation;chest discomfort;heartburn;nausea;sore throat,Gastroesophageal Reflux (GERD)
+chest discomfort;cough;feeling of dread;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+back pain;blood in urine;burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+cold hands and feet;fatigue;nasal congestion;pale skin;weakness,Iron-Deficiency Anemia
+acid regurgitation;chest discomfort;difficulty swallowing;heartburn;itchy throat;nausea,Gastroesophageal Reflux (GERD)
+dizziness;nausea;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+shortness of breath;sweating;trembling,Anxiety / Panic Attack
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+chills;fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+blurred vision;chest discomfort;mucus production;sore throat,Bronchitis
+body aches;chills;cough;loss of appetite;runny nose;sweating,Influenza (Flu)
+dizziness;nausea;rapid heartbeat;trembling,Anxiety / Panic Attack
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+headache;nasal congestion;reduced sense of smell;swollen lymph nodes,Sinusitis
+chest discomfort;fatigue;mucus production;persistent cough,Bronchitis
+blood in urine;body aches;chills;high fever;loss of appetite;runny nose,Influenza (Flu)
+dark urine;dizziness;dry mouth;headache;thirst,Dehydration
+fatigue;headache;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+chills;fatigue;mucus production;sore throat,Bronchitis
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+feeling of dread;sweating;trembling,Anxiety / Panic Attack
+itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+body aches;cough;high fever;loss of appetite;runny nose,Influenza (Flu)
+burning urination;frequent urination;high fever;mild fever,Urinary Tract Infection
+fatigue;mild fever;nasal congestion;runny nose;sneezing,Common Cold
+body aches;chills;cough;fatigue;high fever,Influenza (Flu)
+fatigue;lower abdominal pain;runny nose;sneezing;sore throat,Common Cold
+chest discomfort;fatigue;mucus production;persistent cough;shortness of breath;sore throat,Bronchitis
+dry cough;fatigue;fever;loss of taste or smell,COVID-19
+fever;headache;painful swallowing;severe sore throat,Strep Throat
+abdominal pain;burning urination;nausea;vomiting,Food Poisoning
+abdominal pain;fatigue;headache;loss of appetite;nausea;vomiting,Food Poisoning
+dark urine;dry mouth;fatigue;headache;thirst,Dehydration
+itchy eyes;itchy throat;nasal congestion;runny nose;watery eyes,Seasonal Allergies
+chest discomfort;chills;mucus production;persistent cough,Bronchitis
+brittle nails;dizziness;fatigue;headache;rapid heartbeat;watery eyes;weakness,Iron-Deficiency Anemia
+fatigue;headache;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+cough;itchy eyes;itchy throat;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+fatigue;itchy throat;runny nose;sneezing,Seasonal Allergies
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+acid regurgitation;chest discomfort;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+feeling of dread;numbness or tingling;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+abdominal pain;diarrhea;headache;nausea;vomiting,Food Poisoning
+blurred vision;nausea;sensitivity to light;severe headache,Migraine
+chills;fever;loss of appetite;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+cough;headache;nasal congestion;sneezing;sore throat,Common Cold
+mild fever;nausea;vomiting,Food Poisoning
+abdominal pain;diarrhea;headache;mild fever;nausea;vomiting,Food Poisoning
+itchy eyes;runny nose;sneezing,Seasonal Allergies
+fatigue;itchy eyes;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+cough;facial pain;headache;nasal congestion,Sinusitis
+dizziness;fatigue;nausea;sensitivity to light;severe headache;vomiting,Migraine
+body aches;diarrhea;dry cough;fever;loss of taste or smell;reduced urination,COVID-19
+nausea;sensitivity to light;sensitivity to sound,Migraine
+headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+fatigue;headache;red spots on palate;runny nose;sneezing,Common Cold
+chest discomfort;fatigue;shortness of breath;wheezing,Bronchitis
+acid regurgitation;confusion;dark urine;dizziness;dry mouth;headache,Dehydration
+brittle nails;cold hands and feet;dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+lower abdominal pain;nasal congestion;runny nose;sneezing;watery eyes,Seasonal Allergies
+chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+body aches;dry cough;fever;sore throat;thirst,COVID-19
+cough;headache;itchy throat;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+body aches;diarrhea;dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+blood in urine;burning urination;cloudy urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+back pain;fatigue;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+body aches;fatigue;headache;high fever;runny nose,Influenza (Flu)
+headache;severe sore throat;swollen lymph nodes,Strep Throat
+blurred vision;fatigue;sensitivity to light;sensitivity to sound;severe headache,Migraine
+itchy eyes;itchy throat;mild fever;sneezing,Seasonal Allergies
+chest discomfort;fatigue;mucus production;persistent cough;wheezing,Bronchitis
+abdominal pain;diarrhea;fatigue;headache;nausea;persistent cough;vomiting,Food Poisoning
+chest discomfort;chronic cough;heartburn;nausea;severe headache,Gastroesophageal Reflux (GERD)
+back pain;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+acid regurgitation;chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+chest discomfort;chills;mucus production;wheezing,Bronchitis
+chills;fatigue;headache;high fever;loss of appetite,Influenza (Flu)
+nausea;sensitivity to light;severe headache,Migraine
+body aches;chills;high fever;sore throat;sweating,Influenza (Flu)
+chest discomfort;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+back pain;blood in urine;burning urination;cloudy urine;fatigue;frequent urination;lower abdominal pain,Urinary Tract Infection
+body aches;high fever;reduced sense of smell;runny nose;sore throat;sweating,Influenza (Flu)
+burning urination;rapid heartbeat;sweating,Anxiety / Panic Attack
+brittle nails;dizziness;fatigue;painful swallowing;weakness,Iron-Deficiency Anemia
+chills;confusion;fever;loss of appetite;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+itchy eyes;runny nose;sneezing;watery eyes,Seasonal Allergies
+dry mouth;fatigue;headache;thirst,Dehydration
+chest discomfort;mild fever;mucus production;sore throat;wheezing,Bronchitis
+body aches;chills;cough;fatigue;headache;high fever;nausea;runny nose;sore throat,Influenza (Flu)
+sweating;trembling,Anxiety / Panic Attack
+body aches;chills;chronic cough;cough;fatigue;high fever;loss of appetite,Influenza (Flu)
+abdominal pain;chills;diarrhea;headache;itchy eyes;loss of appetite;nausea;vomiting,Food Poisoning
+itchy eyes;runny nose;sneezing;watery eyes;wheezing,Seasonal Allergies
+body aches;dry cough;fatigue;fever;sore throat,COVID-19
+chest discomfort;chills;fatigue;mucus production;persistent cough;wheezing,Bronchitis
+cough;itchy eyes;runny nose;sneezing,Seasonal Allergies
+burning urination;frequent urination,Urinary Tract Infection
+acid regurgitation;chest discomfort,Gastroesophageal Reflux (GERD)
+dizziness;fatigue;pale skin;rapid heartbeat;shortness of breath;weakness,Iron-Deficiency Anemia
+dark urine;reduced urination;thirst,Dehydration
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+acid regurgitation;chest discomfort;heartburn,Gastroesophageal Reflux (GERD)
+nausea;rapid heartbeat;trembling,Anxiety / Panic Attack
+fatigue;headache;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+cough;nasal congestion;runny nose;severe headache;sneezing;sore throat,Common Cold
+cough;fatigue;headache;sneezing;sore throat,Common Cold
+cough;fatigue;itchy eyes;runny nose;sneezing;swollen lymph nodes;watery eyes,Seasonal Allergies
+cold hands and feet;dizziness;fatigue;rapid heartbeat;weakness,Iron-Deficiency Anemia
+fatigue;high fever;itchy eyes;sneezing;watery eyes,Seasonal Allergies
+fever;severe sore throat;swollen lymph nodes,Strep Throat
+abdominal pain;fatigue;sweating;vomiting,Food Poisoning
+blood in urine;burning urination;cloudy urine;frequent urination,Urinary Tract Infection
+fever;numbness or tingling;rapid heartbeat;shortness of breath;sweating,Anxiety / Panic Attack
+dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+dark urine;dizziness;dry mouth;thirst,Dehydration
+feeling of dread;nausea;rapid heartbeat;shortness of breath,Anxiety / Panic Attack
+body aches;chills;loss of appetite;runny nose,Influenza (Flu)
+chest discomfort;dizziness;nausea;rapid heartbeat;sweating;trembling,Anxiety / Panic Attack
+dark urine;diarrhea;thirst,Dehydration
+back pain;burning urination;cloudy urine;frequent urination;mild fever,Urinary Tract Infection
+nausea;sensitivity to light,Migraine
+acid regurgitation;blurred vision;nausea;sensitivity to light;severe headache,Migraine
+facial pain;headache;mild fever;nasal congestion;thick nasal discharge;tooth pain,Sinusitis
+fatigue;headache;nasal congestion;tooth pain,Sinusitis
+burning urination;frequent urination;loss of taste or smell;lower abdominal pain;mild fever,Urinary Tract Infection
+cough;mild fever;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+abdominal pain;diarrhea;fatigue;headache;nausea;sensitivity to sound;vomiting,Food Poisoning
+cough;fatigue;loss of taste or smell;runny nose;sneezing;sore throat,Common Cold
+acid regurgitation;difficulty swallowing;heartburn,Gastroesophageal Reflux (GERD)
+chest discomfort;lower abdominal pain;mucus production;wheezing,Bronchitis
+fatigue;headache;mild fever;nasal congestion;runny nose,Sinusitis
+chills;painful swallowing;severe sore throat,Strep Throat
+chills;mucus production;persistent cough;wheezing,Bronchitis
+back pain;blood in urine;burning urination;fatigue;frequent urination;lower abdominal pain;weakness,Urinary Tract Infection
+mild fever;nasal congestion;thick nasal discharge,Sinusitis
+feeling of dread;nausea;rapid heartbeat;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+blood in urine;burning urination;cloudy urine;fatigue;frequent urination,Urinary Tract Infection
+chills;fatigue;mucus production;persistent cough;shortness of breath,Bronchitis
+dark urine;frequent urination;lower abdominal pain,Urinary Tract Infection
+confusion;dark urine;dizziness;dry mouth;fatigue;thirst,Dehydration
+facial pain;fatigue;mild fever;mucus production;nasal congestion;reduced sense of smell;tooth pain,Sinusitis
+fever;headache;painful swallowing;red spots on palate;severe sore throat;swollen lymph nodes;thirst,Strep Throat
+dizziness;rapid heartbeat;trembling,Anxiety / Panic Attack
+dry cough;fatigue;fever;loss of taste or smell;shortness of breath,COVID-19
+headache;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;mild fever;mucus production;persistent cough;wheezing,Bronchitis
+body aches;fatigue;headache;sweating,Influenza (Flu)
+fever;severe sore throat,Strep Throat
+blurred vision;nausea;sensitivity to light;severe headache,Migraine
+facial pain;fatigue;mild fever;reduced sense of smell;thick nasal discharge;tooth pain,Sinusitis
+body aches;dry cough;fatigue;fever,COVID-19
+cough;fatigue;nasal congestion;sneezing;sore throat,Common Cold
+cough;nasal congestion;sore throat,Common Cold
+dark urine;dizziness;dry mouth;headache,Dehydration
+cough;nasal congestion;sneezing;watery eyes,Seasonal Allergies
+painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+fatigue;itchy eyes;nasal congestion;sneezing,Seasonal Allergies
+body aches;dry cough;facial pain;fatigue;fever;headache;loss of taste or smell;shortness of breath,COVID-19
+cough;nasal congestion;persistent cough;runny nose;sneezing;sore throat;watery eyes,Common Cold
+headache;loss of taste or smell;mild fever;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+fatigue;itchy eyes;nasal congestion;reduced urination;runny nose;sneezing;watery eyes,Seasonal Allergies
+painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+dizziness;numbness or tingling;shortness of breath;sweating,Anxiety / Panic Attack
+confusion;dark urine;dry mouth;fatigue;thirst,Dehydration
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+chills;fever;painful swallowing;red spots on palate;severe sore throat,Strep Throat
+cough;facial pain;headache;nasal congestion;thick nasal discharge,Sinusitis
+back pain;nasal congestion;runny nose;sneezing;sore throat,Common Cold
+cough;nasal congestion;runny nose;severe sore throat;sneezing;sore throat;watery eyes,Common Cold
+chills;fatigue;high fever;runny nose,Influenza (Flu)
+fatigue;headache;nasal congestion;sneezing,Common Cold
+abdominal pain;chills;diarrhea;headache;itchy eyes;loss of appetite;vomiting,Food Poisoning
+abdominal pain;fatigue;headache;nausea;vomiting,Food Poisoning
+cough;fatigue;nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+acid regurgitation;chest discomfort;heartburn;nausea;sensitivity to sound;sore throat,Gastroesophageal Reflux (GERD)
+chills;mucus production;persistent cough;wheezing,Bronchitis
+runny nose;sneezing;sore throat,Common Cold
+dizziness;nausea;sensitivity to sound;severe headache,Migraine
+fatigue;pale skin;rapid heartbeat;weakness,Iron-Deficiency Anemia
+abdominal pain;chills;diarrhea;nausea,Food Poisoning
+nausea;sensitivity to light;sensitivity to sound;severe headache,Migraine
+body aches;cough;high fever;loss of appetite;sore throat,Influenza (Flu)
+blurred vision;fatigue;nausea;sensitivity to light,Migraine
+nasal congestion;runny nose;sneezing;sore throat;watery eyes,Common Cold
+dizziness;dry mouth;nausea;sensitivity to light;sensitivity to sound,Migraine
+abdominal pain;chills;diarrhea;nausea,Food Poisoning
+dry mouth;fatigue;thirst,Dehydration
+back pain;blood in urine;burning urination;fatigue;frequent urination;mild fever,Urinary Tract Infection
+acid regurgitation;chest discomfort;chronic cough;heartburn;sore throat,Gastroesophageal Reflux (GERD)
+confusion;dark urine;dizziness;dry mouth;thirst,Dehydration
+fever;loss of appetite;painful swallowing;severe sore throat;swollen lymph nodes,Strep Throat
+itchy eyes;sneezing,Seasonal Allergies
+nausea;persistent cough;sensitivity to light;sensitivity to sound;severe headache;vomiting,Migraine
+brittle nails;dark urine;fatigue;pale skin;shortness of breath;weakness,Iron-Deficiency Anemia
+body aches;cough;headache;high fever,Influenza (Flu)
+chest discomfort;dizziness;shortness of breath;sweating;trembling,Anxiety / Panic Attack
+back pain;burning urination;fatigue;frequent urination;lower abdominal pain;mild fever,Urinary Tract Infection
+confusion;dark urine;dizziness;dry mouth;thirst;trembling,Dehydration
+cold hands and feet;dizziness;dry cough;fatigue;pale skin;shortness of breath,Iron-Deficiency Anemia
+burning urination;dry cough;frequent urination;mild fever,Urinary Tract Infection
