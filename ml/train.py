@@ -17,7 +17,6 @@ Run:  python -m ml.train
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -32,6 +31,7 @@ from sklearn.model_selection import StratifiedKFold, cross_val_score, train_test
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.preprocessing import MultiLabelBinarizer
 
+from ml.bundle import ModelBundle
 from ml.vocab import SYMPTOMS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -47,25 +47,6 @@ def candidate_models() -> dict[str, ClassifierMixin]:
         "logistic_regression": LogisticRegression(max_iter=2000, C=1.0, random_state=SEED),
         "multinomial_nb": MultinomialNB(alpha=0.5),
     }
-
-
-@dataclass
-class ModelBundle:
-    """Everything needed at inference time, saved as one artifact."""
-
-    model: ClassifierMixin
-    encoder: MultiLabelBinarizer
-    model_name: str
-    version: str
-    trained_at: str
-
-    @property
-    def classes(self) -> list[str]:
-        return list(self.model.classes_)
-
-    @property
-    def symptoms(self) -> list[str]:
-        return list(self.encoder.classes_)
 
 
 def load_dataset(path: Path = DATA_PATH) -> tuple[list[list[str]], list[str]]:
