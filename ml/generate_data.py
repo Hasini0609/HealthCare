@@ -1,9 +1,13 @@
 """Generate a reproducible mock dataset of (symptoms -> condition) rows.
 
 Each synthetic "patient" for a condition gets:
-  * a random subset (>= 2) of the condition's core symptoms
+  * a random subset (1..all) of the condition's core symptoms
   * each occasional symptom with probability OCCASIONAL_P
-  * with probability NOISE_P, one unrelated symptom (simulates real-world noise)
+  * 0-2 unrelated symptoms, each added with probability NOISE_P
+    (simulates comorbidities and imprecise self-reporting)
+
+Patients reporting only one or two shared symptoms (e.g. just "fatigue") are
+genuinely ambiguous, which keeps the task realistic rather than trivially separable.
 
 Run:  python -m ml.generate_data
 """
@@ -20,7 +24,7 @@ from ml.vocab import CONDITION_PROFILES, SYMPTOMS
 DEFAULT_OUTPUT = Path(__file__).resolve().parent.parent / "data" / "mock_symptoms.csv"
 ROWS_PER_CONDITION = 150
 OCCASIONAL_P = 0.35
-NOISE_P = 0.25
+NOISE_P = 0.4
 SEED = 42
 
 
@@ -32,11 +36,12 @@ def generate_rows(rows_per_condition: int = ROWS_PER_CONDITION, seed: int = SEED
         related = set(core) | set(occasional)
         unrelated = [s for s in SYMPTOMS if s not in related]
         for _ in range(rows_per_condition):
-            k = rng.randint(min(2, len(core)), len(core))
+            k = rng.randint(1, len(core))
             symptoms = set(rng.sample(core, k))
             symptoms.update(s for s in occasional if rng.random() < OCCASIONAL_P)
-            if unrelated and rng.random() < NOISE_P:
-                symptoms.add(rng.choice(unrelated))
+            for _ in range(2):
+                if unrelated and rng.random() < NOISE_P:
+                    symptoms.add(rng.choice(unrelated))
             rows.append({"symptoms": ";".join(sorted(symptoms)), "condition": condition})
     rng.shuffle(rows)
     return rows

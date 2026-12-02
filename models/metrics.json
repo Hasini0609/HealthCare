@@ -1,0 +1,115 @@
+{
+  "model": "logistic_regression",
+  "version": "1.0.0",
+  "n_samples": 2100,
+  "n_train": 1680,
+  "n_test": 420,
+  "n_symptoms": 64,
+  "n_conditions": 14,
+  "cv_accuracy": {
+    "logistic_regression": 0.9423,
+    "multinomial_nb": 0.9369
+  },
+  "test_accuracy": 0.9452,
+  "test_top3_accuracy": 0.9976,
+  "test_macro_f1": 0.9454,
+  "per_class": {
+    "Anxiety / Panic Attack": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9,
+      "f1-score": 0.9310344827586207,
+      "support": 30.0
+    },
+    "Bronchitis": {
+      "precision": 0.9655172413793104,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9491525423728814,
+      "support": 30.0
+    },
+    "COVID-19": {
+      "precision": 0.8285714285714286,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.8923076923076924,
+      "support": 30.0
+    },
+    "Common Cold": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8,
+      "f1-score": 0.8275862068965517,
+      "support": 30.0
+    },
+    "Dehydration": {
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9655172413793104,
+      "support": 30.0
+    },
+    "Food Poisoning": {
+      "precision": 0.9354838709677419,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9508196721311475,
+      "support": 30.0
+    },
+    "Gastroesophageal Reflux (GERD)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "Influenza (Flu)": {
+      "precision": 0.9354838709677419,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9508196721311475,
+      "support": 30.0
+    },
+    "Iron-Deficiency Anemia": {
+      "precision": 0.9655172413793104,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9491525423728814,
+      "support": 30.0
+    },
+    "Migraine": {
+      "precision": 0.967741935483871,
+      "recall": 1.0,
+      "f1-score": 0.9836065573770492,
+      "support": 30.0
+    },
+    "Seasonal Allergies": {
+      "precision": 0.8709677419354839,
+      "recall": 0.9,
+      "f1-score": 0.8852459016393442,
+      "support": 30.0
+    },
+    "Sinusitis": {
+      "precision": 0.967741935483871,
+      "recall": 1.0,
+      "f1-score": 0.9836065573770492,
+      "support": 30.0
+    },
+    "Strep Throat": {
+      "precision": 1.0,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9830508474576272,
+      "support": 30.0
+    },
+    "Urinary Tract Infection": {
+      "precision": 1.0,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9830508474576272,
+      "support": 30.0
+    },
+    "accuracy": 0.9452380952380952,
+    "macro avg": {
+      "precision": 0.9470324169712379,
+      "recall": 0.9452380952380953,
+      "f1-score": 0.9453536259756378,
+      "support": 420.0
+    },
+    "weighted avg": {
+      "precision": 0.9470324169712376,
+      "recall": 0.9452380952380952,
+      "f1-score": 0.945353625975638,
+      "support": 420.0
+    }
+  }
+}
