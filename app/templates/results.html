@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Your results{% endblock %}
+{% block content %}
+{% if just_saved %}
+<div class="alert alert-success" role="status">Result saved.</div>
+{% endif %}
+
+<section class="card">
+  <h1>{% if saved %}{{ saved.label or "Saved result" }}{% else %}Possible conditions{% endif %}</h1>
+  {% if saved %}<p class="muted">Saved {{ saved.created_at }}</p>{% endif %}
+
+  <div class="alert {% if result.status.value == 'ok' %}alert-info{% elif result.status.value == 'low_confidence' %}alert-warn{% else %}alert-error{% endif %}" role="status">
+    {{ result.message }}
+  </div>
+
+  {% if result.predictions %}
+  <ol class="predictions">
+    {% for p in result.predictions %}
+    <li class="prediction">
+      <div class="prediction-head">
+        <span class="condition">{{ p.condition }}</span>
+        <span class="score">{{ p.percent }}%</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ p.percent }}"
+           aria-label="Confidence for {{ p.condition }}">
+        <div class="bar-fill {% if p.percent >= 40 %}bar-high{% else %}bar-low{% endif %}" data-pct="{{ p.percent }}"></div>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+
+  <h2>Symptoms analysed</h2>
+  {% if result.recognized_symptoms %}
+  <ul class="chips static">{% for s in result.recognized_symptoms %}<li class="chip"><span>{{ s }}</span></li>{% endfor %}</ul>
+  {% else %}<p class="muted">None recognised.</p>{% endif %}
+
+  {% if result.unrecognized_symptoms %}
+  <p class="muted">Not recognised (ignored):
+    {% for s in result.unrecognized_symptoms %}<code>{{ s }}</code>{% if not loop.last %}, {% endif %}{% endfor %}
+  </p>
+  {% endif %}
+
+  <p class="muted small">Model: {{ result.model_version }}</p>
+</section>
+
+<section class="card actions">
+  {% if saved %}
+    <a class="btn btn-secondary" href="/saved/{{ saved.id }}/download">Download JSON</a>
+    <form action="/saved/{{ saved.id }}/delete" method="post" class="inline">
+      <button type="submit" class="btn btn-danger">Delete</button>
+    </form>
+    <a class="btn btn-primary" href="/">New check</a>
+  {% else %}
+    {% if result.recognized_symptoms %}
+    <form action="/save" method="post" class="save-form">
+      {% for s in result.recognized_symptoms %}<input type="hidden" name="symptoms" value="{{ s }}">{% endfor %}
+      <label for="label">Label <span class="muted">(optional)</span></label>
+      <div class="picker">
+        <input id="label" name="label" type="text" maxlength="80" placeholder="e.g. Monday evening">
+        <button type="submit" class="btn btn-primary">Save results</button>
+      </div>
+    </form>
+    {% endif %}
+    <a class="btn btn-secondary" href="/">Start over</a>
+  {% endif %}
+</section>
+{% endblock %}
