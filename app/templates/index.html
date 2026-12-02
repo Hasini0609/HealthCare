@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Check your symptoms{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>What symptoms are you experiencing?</h1>
+  <p class="muted">Add one or more symptoms. We'll suggest conditions that commonly match them, with a confidence score.</p>
+
+  <div id="client-error" class="alert alert-error" role="alert" hidden></div>
+  {% if errors %}
+  <div class="alert alert-error" role="alert">
+    <ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+
+  <form id="symptom-form" action="/predict" method="post" novalidate>
+    <label for="symptom-search">Search symptoms</label>
+    <div class="picker">
+      <input id="symptom-search" type="text" list="symptom-options" maxlength="60"
+             placeholder="e.g. fever, cough, headache" autocomplete="off">
+      <button type="button" id="add-symptom" class="btn btn-secondary">Add</button>
+    </div>
+    <datalist id="symptom-options">
+      {% for s in symptoms %}<option value="{{ s }}">{% endfor %}
+    </datalist>
+
+    <ul id="chips" class="chips" aria-label="Selected symptoms">
+      {% for s in selected %}
+      <li class="chip"><span>{{ s }}</span><input type="hidden" name="symptoms" value="{{ s }}">
+        <button type="button" class="chip-remove" aria-label="Remove {{ s }}">&times;</button></li>
+      {% endfor %}
+    </ul>
+
+    <label for="other">Other symptoms <span class="muted">(optional, comma-separated)</span></label>
+    <textarea id="other" name="other" rows="2" maxlength="600"
+              placeholder="e.g. tired, stuffy nose">{{ other }}</textarea>
+
+    <button type="submit" class="btn btn-primary">Check symptoms</button>
+  </form>
+</section>
+
+{% if symptoms %}
+<details class="card">
+  <summary>See all {{ symptoms|length }} symptoms the model understands</summary>
+  <div class="all-symptoms">
+    {% for s in symptoms %}<button type="button" class="tag" data-symptom="{{ s }}">{{ s }}</button>{% endfor %}
+  </div>
+</details>
+{% endif %}
+{% endblock %}
