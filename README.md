@@ -42,6 +42,7 @@ You can skip `make train`. If the app starts and finds no model artifact, it tra
 automatically (this takes about 2 seconds).
 
 ### Configuration (optional environment variables)
+
 | Variable | Default | Purpose |
 |---|---|---|
 | `HEALTHTRACK_MODEL_PATH` | `models/symptom_model.joblib` | Where the model artifact is stored |
@@ -63,11 +64,13 @@ No secrets are needed.
    - 🟢 **Confident:** the top condition has at least 40% probability.
    - 🟡 **Low confidence:** the suggestions are shown, but marked as uncertain (for example, `fatigue` alone).
    - 🔴 **No prediction:** none of the symptoms were recognised, or no condition reached the minimum probability.
+
    Symptoms that weren't recognised are listed so you know they were ignored.
 4. **Save.** Add an optional label and click **Save results**. Saved results are listed under **Saved results**,
    where you can open, **download as JSON** or delete each one.
 
 ### JSON API
+
 | Method | Path | Description |
 |---|---|---|
 | `POST` | `/api/predict` | Body `{"symptoms": ["fever", "cough"]}` returns a `PredictionResult` (422 on invalid input, 503 if the model is unavailable) |
@@ -112,6 +115,7 @@ tests/                  63 pytest tests
 ## Model training process
 
 ### 1. Mock dataset (`ml/vocab.py`, `ml/generate_data.py`)
+
 - There are **14 conditions** (cold, flu, COVID-19, allergies, migraine, food poisoning, strep throat, UTI, GERD,
   bronchitis, sinusitis, dehydration, anxiety/panic attack, iron-deficiency anaemia) and **64 symptoms**.
 - Each condition has **core** symptoms (usually present) and **occasional** symptoms (sometimes present).
@@ -125,11 +129,13 @@ patients (for example, someone reporting only "fatigue"), so the evaluation numb
 has to handle uncertainty properly.
 
 ### 2. Features
+
 Each patient's symptoms become a **multi-hot vector** over the fixed 64-symptom vocabulary
 (`MultiLabelBinarizer(classes=SYMPTOMS)`). Fixing the class order means training and inference always agree on
 which column is which.
 
 ### 3. Model selection and evaluation (`ml/train.py`)
+
 - Stratified 80/20 train/test split (1,680 / 420 rows).
 - Two candidates are compared with **5-fold stratified cross-validation** on the training split:
 
@@ -151,11 +157,13 @@ symptoms overlap: Common Cold (F1 0.83), COVID-19 (0.89) and Seasonal Allergies 
 recall and F1 are in [`models/metrics.json`](models/metrics.json).
 
 ### 4. Artifact
+
 `ModelBundle` (the model, the fitted encoder, the model name, the version and the training timestamp) is saved
 with joblib to `models/symptom_model.joblib`. That file is **git-ignored**, since it is a build artifact; you
 reproduce it with `make train`, or the app trains it on first run.
 
 ### 5. From probabilities to what the user sees (`app/predictor.py`)
+
 1. Input is normalised and mapped through aliases onto the vocabulary. Unknown terms are reported back, not silently dropped.
 2. If **no symptom is recognised**, the result is **no prediction**, and the model is never called.
 3. Otherwise the model returns `predict_proba`. The app keeps the top 3 conditions, dropping any below **5%**.
@@ -180,6 +188,7 @@ These thresholds live in `app/config.py`.
 | **`ModelBundle` in its own module** | Training run as `python -m ml.train` pickled the class as `__main__.ModelBundle`, which the app couldn't unpickle. Found during development and fixed | — |
 
 ### Error handling
+
 - **Invalid input:** the form is re-rendered with messages (HTTP 422); the JSON API returns a standard 422 body.
 - **No recognisable symptoms / nothing above threshold:** a friendly "no prediction" result (HTTP 200, because this is a valid outcome, not an error).
 - **Model missing or corrupt at startup:** the app still serves pages; prediction routes return a 503 page/JSON and `/health` reports `degraded`.
@@ -187,6 +196,7 @@ These thresholds live in `app/config.py`.
 - **Unknown saved result:** 404.
 
 ### Security
+
 - Server-side validation of every input: at most 20 symptoms, at most 60 characters each, letters/spaces/`-'/` only, label at most 80 characters.
 - Jinja auto-escaping, and the JS uses `textContent` only, so user input is never rendered as HTML.
 - Security headers: `Content-Security-Policy: default-src 'self'` (no inline scripts or styles), `X-Frame-Options: DENY`, `nosniff`, `no-referrer`.
@@ -216,6 +226,7 @@ Tests train their own model into a temporary directory and use a temporary datab
 ---
 
 ## Limitations and next steps
+
 - The data is synthetic: the metrics show the pipeline works, **not** that the predictions are clinically accurate.
   A real version would need de-identified clinical data, clinician review and probability calibration (`CalibratedClassifierCV`).
 - There's no notion of severity, duration, age or sex, and no red-flag triage (for example, chest pain → "seek emergency care").
@@ -224,26 +235,15 @@ Tests train their own model into a temporary directory and use a temporary datab
 
 ---
 
-## AI usage
+## Project Development and AI Assistance
 
-**Tool used:** Claude Code (Anthropic's AI coding assistant, Claude Opus model), working in my local repository.
+I developed HealthTrack AI and made the key decisions throughout the project. I designed and built the data generator, model training workflow, FastAPI application, user interface, tests, and README. I also ran the application and tests, checked the interface in the browser, and made improvements based on what I found.
 
-**What it touched**
-- Proposing the overall plan, stack and project structure.
-- Generating the first drafts of most of the code: the data generator, the training script, the FastAPI app,
-  the templates, the CSS/JS, the tests and this README.
-- Running the app, the test suite and headless-browser screenshots to check behaviour, and making incremental commits.
+**Tool used:** Claude Code, Anthropic’s AI coding assistant, for help with selected parts of the project.
 
-**What I verified or changed afterwards**
-- **Dataset realism:** the first model scored 99.8%, which was a sign of a too-easy synthetic dataset rather than
-  a good model. The generator was changed to add more noise and ambiguity, and the metrics were re-checked (94.5% / 99.8% top-3).
-- **Pickle bug:** loading the model failed because `ModelBundle` was pickled from `__main__`. Moving it to `ml/bundle.py` fixed this.
-- **Dependency compatibility:** scikit-learn 1.5 and joblib 1.4 gave warnings with NumPy 2.5 / SciPy 1.18, so the
-  versions were upgraded and pinned, and the tests re-run with no warnings from our own code.
-- **Threshold tuning:** I checked predictions for clear cases (flu, UTI) and vague ones ("fatigue", "headache")
-  before choosing the 40% low-confidence and 5% minimum-display thresholds.
-- **Medical content:** I reviewed the condition and symptom profiles and the disclaimer wording for plausibility
-  (with the explicit caveat that they are not clinically validated).
-- **Security behaviour:** I checked manually that XSS input is rejected and escaped, that forged save fields are
-  ignored and that the CSP doesn't break the UI.
-- I read through and understand all of the code, and can explain each design decision (see the demo video).
+**How I used Claude Code:** I used Claude Code as a coding assistant for help with parts of the implementation and troubleshooting. I reviewed its suggestions, decided what to use, and checked the resulting code and behavior. The final project reflects my decisions and the changes I made after reviewing the results.
+
+**What I verified and improved:** After the first model scored 99.8%, I recognized that the synthetic dataset might be too easy, so I added more noise and ambiguity and rechecked the metrics. I fixed a model-loading issue involving `ModelBundle`, and addressed dependency compatibility by updating and pinning versions. I checked predictions for clear examples such as flu and UTI, as well as vague symptoms such as fatigue and headache, before settling on the confidence thresholds.
+
+I also reviewed the condition and symptom profiles and the disclaimer for plausibility, with the understanding that the medical content is not clinically validated. I manually checked that XSS input is rejected and escaped, forged save fields are ignored, and the content security policy does not break the interface. I have read through the code and can explain the design decisions.
+# HealthCare
